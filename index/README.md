@@ -1,13 +1,13 @@
 # Nate B Jones Podcast Index
 
-Index of 903 episodes across 121 topics.
+Index of 904 episodes across 121 topics.
 
 ## Topics
 
 - [Frameworks](frameworks.md) (693 episodes)
 - [Make](make.md) (623 episodes)
 - [Ai Tools](ai-tools.md) (623 episodes)
-- [Ai Strategy](ai-strategy.md) (592 episodes)
+- [Ai Strategy](ai-strategy.md) (593 episodes)
 - [Coding](coding.md) (530 episodes)
 - [Product Management](product-management.md) (507 episodes)
 - [Ai News](ai-news.md) (441 episodes)
@@ -52,8 +52,8 @@ Index of 903 episodes across 121 topics.
 - [Aws](aws.md) (45 episodes)
 - [Stripe](stripe.md) (44 episodes)
 - [Lovable](lovable.md) (44 episodes)
+- [Opinion](opinion.md) (40 episodes)
 - [Linkedin](linkedin.md) (40 episodes)
-- [Opinion](opinion.md) (39 episodes)
 - [Computer Use](computer-use.md) (36 episodes)
 - [Notion](notion.md) (35 episodes)
 - [Sonnet](sonnet.md) (35 episodes)
@@ -113,14 +113,14 @@ Index of 903 episodes across 121 topics.
 - [Stable Diffusion](stable-diffusion.md) (2 episodes)
 - [Chroma](chroma.md) (2 episodes)
 - [Alfred](alfred.md) (2 episodes)
-- [Cowork](cowork.md) (2 episodes)
 - [Claude Cowork](claude-cowork.md) (2 episodes)
+- [Cowork](cowork.md) (2 episodes)
 - [Browser Company](browser-company.md) (2 episodes)
 - [Ollama](ollama.md) (2 episodes)
 - [Palantir](palantir.md) (1 episodes)
 - [Anthropic Api](anthropic-api.md) (1 episodes)
-- [Fiverr](fiverr.md) (1 episodes)
 - [Duolingo](duolingo.md) (1 episodes)
+- [Fiverr](fiverr.md) (1 episodes)
 - [Qualcomm](qualcomm.md) (1 episodes)
 - [Raycast](raycast.md) (1 episodes)
 - [Pinecone](pinecone.md) (1 episodes)
