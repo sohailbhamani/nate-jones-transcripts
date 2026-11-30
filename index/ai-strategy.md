@@ -1,7 +1,8 @@
 # Ai Strategy
 
-Episodes discussing **Ai Strategy** (591 episodes):
+Episodes discussing **Ai Strategy** (592 episodes):
 
+- [Stop Hitting Try Again on Weird AI Answers (Do This Instead)](../episodes/2026-11-29-stop-hitting-try-again-on-weird-ai-answers-do-this-instead/transcript.md) (2026-11-29)
 - [Nvidia Took Jensen Back. Don't Expect Cheaper Laptops In 2027.](../episodes/2026-11-25-nvidia-took-jensen-back-dont-expect-cheaper-laptops-in-2027/transcript.md) (2026-11-25)
 - [The AI bubble is bigger than you think ⚠️ Jensen is back! #investing #stocks #shorts](../episodes/2026-11-24-the-ai-bubble-is-bigger-than-you-think-jensen-is-back-investing-stocks-shorts/transcript.md) (2026-11-24)
 - [GPT-6.2 Astra got brutal reviews. Gemini 4 Neon got raves. Here's why both are right.](../episodes/2026-11-23-gpt-62-astra-got-brutal-reviews-gemini-4-neon-got-raves-heres-why-both-are-right/transcript.md) (2026-11-23)
