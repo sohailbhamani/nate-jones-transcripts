@@ -1,7 +1,8 @@
 # Workflows
 
-Episodes discussing **Workflows** (361 episodes):
+Episodes discussing **Workflows** (362 episodes):
 
+- [How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.](../episodes/2026-12-01-how-to-survive-the-next-year-of-ai-at-work-10-changes-im-seeing-inside-companies/transcript.md) (2026-12-01)
 - [Microsoft, The FAA And Even The NSA Had Outages In One Week. What Is Happening?](../episodes/2026-11-22-microsoft-the-faa-and-even-the-nsa-had-outages-in-one-week-what-is-happening/transcript.md) (2026-11-22)
 - [When the fix makes the outage worse #microsoft #outage #tech #ai](../episodes/2026-11-21-when-the-fix-makes-the-outage-worse-microsoft-outage-tech-ai/transcript.md) (2026-11-21)
 - [The Robot Brain Might Already Exist. It's A Coding Agent.](../episodes/2026-11-18-the-robot-brain-might-already-exist-its-a-coding-agent/transcript.md) (2026-11-18)

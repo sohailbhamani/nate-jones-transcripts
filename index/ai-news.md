@@ -1,7 +1,8 @@
 # Ai News
 
-Episodes discussing **Ai News** (441 episodes):
+Episodes discussing **Ai News** (442 episodes):
 
+- [How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.](../episodes/2026-12-01-how-to-survive-the-next-year-of-ai-at-work-10-changes-im-seeing-inside-companies/transcript.md) (2026-12-01)
 - [Stop Hitting Try Again on Weird AI Answers (Do This Instead)](../episodes/2026-11-29-stop-hitting-try-again-on-weird-ai-answers-do-this-instead/transcript.md) (2026-11-29)
 - [Microsoft, The FAA And Even The NSA Had Outages In One Week. What Is Happening?](../episodes/2026-11-22-microsoft-the-faa-and-even-the-nsa-had-outages-in-one-week-what-is-happening/transcript.md) (2026-11-22)
 - [Anthropic Ran 1,000 AI Agents For 8 Days. Yours Still Needs The Same Thing Explained Again.](../episodes/2026-11-20-anthropic-ran-1000-ai-agents-for-8-days-yours-still-needs-the-same-thing-explain/transcript.md) (2026-11-20)

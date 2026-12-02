@@ -1,7 +1,8 @@
 # Tutorials
 
-Episodes discussing **Tutorials** (342 episodes):
+Episodes discussing **Tutorials** (343 episodes):
 
+- [How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.](../episodes/2026-12-01-how-to-survive-the-next-year-of-ai-at-work-10-changes-im-seeing-inside-companies/transcript.md) (2026-12-01)
 - [Stop Hitting Try Again on Weird AI Answers (Do This Instead)](../episodes/2026-11-29-stop-hitting-try-again-on-weird-ai-answers-do-this-instead/transcript.md) (2026-11-29)
 - [Is AI Just Making You Faster At A Job You Never Wanted? 4 Steps To Find A Better Use For It.](../episodes/2026-11-27-is-ai-just-making-you-faster-at-a-job-you-never-wanted-4-steps-to-find-a-better/transcript.md) (2026-11-27)
 - [Anthropic Ran 1,000 AI Agents For 8 Days. Yours Still Needs The Same Thing Explained Again.](../episodes/2026-11-20-anthropic-ran-1000-ai-agents-for-8-days-yours-still-needs-the-same-thing-explain/transcript.md) (2026-11-20)

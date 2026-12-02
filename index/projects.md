@@ -1,7 +1,8 @@
 # Projects
 
-Episodes discussing **Projects** (127 episodes):
+Episodes discussing **Projects** (128 episodes):
 
+- [How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.](../episodes/2026-12-01-how-to-survive-the-next-year-of-ai-at-work-10-changes-im-seeing-inside-companies/transcript.md) (2026-12-01)
 - [AI is making you faster at a job you never wanted #ai #careers #futureofwork](../episodes/2026-11-28-ai-is-making-you-faster-at-a-job-you-never-wanted-ai-careers-futureofwork/transcript.md) (2026-11-28)
 - [Is AI Just Making You Faster At A Job You Never Wanted? 4 Steps To Find A Better Use For It.](../episodes/2026-11-27-is-ai-just-making-you-faster-at-a-job-you-never-wanted-4-steps-to-find-a-better/transcript.md) (2026-11-27)
 - [Nvidia Took Jensen Back. Don't Expect Cheaper Laptops In 2027.](../episodes/2026-11-25-nvidia-took-jensen-back-dont-expect-cheaper-laptops-in-2027/transcript.md) (2026-11-25)

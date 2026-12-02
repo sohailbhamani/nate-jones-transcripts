@@ -1,10 +1,76 @@
 {
-  "total_videos": 904,
+  "total_videos": 905,
   "date_range": {
-    "newest": "2026-11-30",
+    "newest": "2026-12-01",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.",
+      "video_id": "GHqxg1NWgZE",
+      "youtube_url": "https://www.youtube.com/watch?v=GHqxg1NWgZE",
+      "publish_date": "2026-12-01",
+      "duration": "17:10",
+      "duration_seconds": 1030,
+      "view_count": 41068,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "How AI is changing jobs in 2027: ten changes I'm seeing inside companies, from deferred hiring to agent infrastructure, and what they mean for your next career move.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/how-ai-is-changing-jobs?utm_source=youtube&utm_medium=video&utm_campaign=how-ai-is-changing-jobs-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=how-ai-is-changing-jobs-launch&utm_content=description\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb Newsletter: https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=how-ai-is-changing-jobs-launch&utm_content=description\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nWhat's really happening to jobs as companies put AI to work?\n\nThe common advice is to learn the tools and get faster. The question that decides your next move is what your employer now needs you to own.\n\nIn this video, I share the inside scoop on ten changes in hiring, AI agents, and career expectations:\n- Why some jobs disappear before anyone gets a chance to apply\n- How AI expectations differ between companies with the same job title\n- Where agent infrastructure, domain expertise, and maintenance are creating new work\n- What juniors, seniors, and job candidates need to show in 2027\n\nIf you're planning a career move in 2027, the work that's shrinking is the first draft, and the work that's growing is owning the decision, the exception, and the result.\n\nChapters:\n00:00 How AI job changes start before layoffs\n00:41 Jobs that disappear before anyone applies\n01:51 Why using AI won't protect a reassignable job\n03:23 AI experience means different things at different companies\n05:04 Multi-agent systems create infrastructure engineering work\n07:00 Product teams need faster decisions\n08:22 Domain experience can qualify you for an AI job\n10:24 Maintaining agents can outgrow building them\n11:52 Prepare to interview with and without AI\n13:16 Juniors who use AI to investigate\n14:51 Seniors have to show what their experience adds\n16:22 What are you seeing in 2027\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n",
+      "yt_tags": [
+        "nate b jones",
+        "nate jones",
+        "artificial intelligence",
+        "AI",
+        "AI news",
+        "AI tools",
+        "machine learning",
+        "generative AI",
+        "ChatGPT",
+        "Claude",
+        "AI prompts",
+        "AI strategy",
+        "tech news",
+        "AI jobs",
+        "future of work",
+        "AI careers",
+        "AI agents",
+        "deferred hiring",
+        "how AI is changing jobs",
+        "AI job interviews",
+        "career move 2027",
+        "nate b jones ai"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "Career",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers",
+        "Founders"
+      ],
+      "entities": {
+        "companies": [
+          "Perplexity",
+          "LinkedIn",
+          "Canva"
+        ],
+        "people": [],
+        "products": [
+          "Claude",
+          "Perplexity",
+          "Make",
+          "Operator",
+          "Projects"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "US companies blamed AI for more than 121,000 announced job cuts through October"
+      ],
+      "transcript_chars": 17463,
+      "folder": "2026-12-01-how-to-survive-the-next-year-of-ai-at-work-10-changes-im-seeing-inside-companies"
+    },
     {
       "title": "The One Move AI Can't Teach You \ud83e\udde0 #creativity #ai #shorts",
       "video_id": "TtmlpKNMxcg",
