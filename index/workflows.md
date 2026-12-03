@@ -1,7 +1,8 @@
 # Workflows
 
-Episodes discussing **Workflows** (362 episodes):
+Episodes discussing **Workflows** (363 episodes):
 
+- [The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.](../episodes/2026-12-02-the-app-era-is-ending-even-salesforce-says-you-might-never-need-to-log-in-again/transcript.md) (2026-12-02)
 - [How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.](../episodes/2026-12-01-how-to-survive-the-next-year-of-ai-at-work-10-changes-im-seeing-inside-companies/transcript.md) (2026-12-01)
 - [Microsoft, The FAA And Even The NSA Had Outages In One Week. What Is Happening?](../episodes/2026-11-22-microsoft-the-faa-and-even-the-nsa-had-outages-in-one-week-what-is-happening/transcript.md) (2026-11-22)
 - [When the fix makes the outage worse #microsoft #outage #tech #ai](../episodes/2026-11-21-when-the-fix-makes-the-outage-worse-microsoft-outage-tech-ai/transcript.md) (2026-11-21)

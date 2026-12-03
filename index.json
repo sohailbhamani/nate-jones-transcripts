@@ -1,10 +1,124 @@
 {
-  "total_videos": 905,
+  "total_videos": 907,
   "date_range": {
-    "newest": "2026-12-01",
+    "newest": "2026-12-03",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Same job title, totally different expectations #ai #career #futureofwork",
+      "video_id": "R7urWnxO7vk",
+      "youtube_url": "https://www.youtube.com/watch?v=R7urWnxO7vk",
+      "publish_date": "2026-12-03",
+      "duration": "0:21",
+      "duration_seconds": 21,
+      "view_count": 680,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Being an AI expert at one company does not guarantee success in a new role. Learn why your job is getting bigger in 2027.\n\nEven with the same job title, expectations vary wildly between organizations. This video breaks down why technical ability alone is insufficient when moving between teams. You will learn that demonstrating impact and managing project failures are often more critical than your proficiency with specific software.\n\nTo build a sustainable career in 2027, you must look beyond the tools. We analyze the shift in professional demands, focusing on how to navigate changing expectations and prove your value in shifting environments. Understanding these dynamics is essential if you want to remain effective regardless of where you are hired.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think your current technical skills are enough to secure your next promotion.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "AI expert",
+        "career in 2027",
+        "job title",
+        "professional demands",
+        "future of work"
+      ],
+      "content_type": "Deep Dive",
+      "primary_topic": "Career",
+      "difficulty": "Intermediate",
+      "audience": [
+        "General"
+      ],
+      "entities": {
+        "companies": [],
+        "people": [],
+        "products": [
+          "Claude"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# Same job title, totally different expectations #ai #career #futureofwork\nYou can be the AI expert at your current company and be well-liked and well-respected and still be woefully underprepared fo"
+      ],
+      "transcript_chars": 363,
+      "folder": "2026-12-03-same-job-title-totally-different-expectations-ai-career-futureofwork"
+    },
+    {
+      "title": "The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.",
+      "video_id": "hPLF5QdEwc4",
+      "youtube_url": "https://www.youtube.com/watch?v=hPLF5QdEwc4",
+      "publish_date": "2026-12-02",
+      "duration": "28:18",
+      "duration_seconds": 1698,
+      "view_count": 6962,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "What happens to Salesforce when you stop opening Salesforce?\n\nSalesforce and OpenAI have partnered to bring ChatGPT directly into your CRM workflow. Learn how this shift changes data access.\n\nThis integration allows users to interact with Salesforce data using voice commands. By leveraging OpenAI DOTS agents, the system handles account management 24/7, which may reduce the need for manual platform logins. We analyze how this impacts business operations and what this means for your daily administrative tasks.\n\nPatrick Stokes, President of Applications and Marketing at Salesforce, joins the conversation to discuss the broader implications of this new Salesforce ChatGPT integration. You will see how these autonomous agents are being positioned to handle complex account management workflows without constant human oversight.\n\nChatGPTforce puts Salesforce inside ChatGPT, so you can do sales work by voice and hand tasks to AI agents. I sat down with Patrick Stokes, President of Applications and Marketing at Salesforce, to talk about what enterprise AI agents need to work.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/chatgptforce-salesforce-ai-agents?utm_source=youtube&utm_medium=video&utm_campaign=chatgptforce-salesforce-ai-agents-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=chatgptforce-salesforce-ai-agents-launch&utm_content=description\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb Newsletter: https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=chatgptforce-salesforce-ai-agents-launch&utm_content=description\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nIn this video, I share the inside scoop on how Salesforce is building for AI agents:\n\n- Why an MCP server alone isn't enough for real Salesforce work\n- How ChatGPT's voice and dots agents put Salesforce in your pocket\n- Where personal agents should run when you close your laptop lid\n- What a CRO building an app mid-meeting means for every manager\n\nThe interface is disappearing fast, and the teams that get trust and iteration speed right are the ones that will keep up.\n\nChapters:\n00:00 Intro\n00:48 What ChatGPTforce is\n02:55 Why an MCP server is not enough\n05:00 Divide every prediction by two\n06:31 Skills, artifacts, and voice\n10:36 Dots and proactive agents\n12:00 Where personal agents should run\n13:39 Trust and useful proactivity\n17:31 How teamwork changed\n20:03 The CRO who built an app in a meeting\n22:01 The 300-pixel chatbot\n26:52 Wrap and the chess championship\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n",
+      "yt_tags": [
+        "Salesforce",
+        "ChatGPT",
+        "AI agents",
+        "account management",
+        "CRM",
+        "nate b jones",
+        "nate jones",
+        "artificial intelligence",
+        "AI",
+        "AI news",
+        "AI tools",
+        "machine learning",
+        "generative AI",
+        "Claude",
+        "AI prompts",
+        "AI strategy",
+        "tech news",
+        "ChatGPTforce",
+        "OpenAI",
+        "enterprise AI",
+        "Patrick Stokes",
+        "Headless 360",
+        "Salesforce ChatGPT integration",
+        "personal AI agents",
+        "AI agents for sales",
+        "salesforce"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "AI Tools",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers",
+        "Founders"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Google",
+          "Salesforce",
+          "Notion",
+          "Slack"
+        ],
+        "people": [],
+        "products": [
+          "ChatGPT",
+          "Claude",
+          "Copilot",
+          "Make",
+          "MCP",
+          "Artifacts"
+        ],
+        "models": []
+      },
+      "concepts": [
+        "Failed to see the change that was really happening"
+      ],
+      "summary": [
+        "Even Salesforce Says You Might Never Need To Log In Again"
+      ],
+      "transcript_chars": 29243,
+      "folder": "2026-12-02-the-app-era-is-ending-even-salesforce-says-you-might-never-need-to-log-in-again"
+    },
     {
       "title": "How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.",
       "video_id": "GHqxg1NWgZE",

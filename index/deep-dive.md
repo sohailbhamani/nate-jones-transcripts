@@ -1,7 +1,8 @@
 # Deep Dive
 
-Episodes discussing **Deep Dive** (160 episodes):
+Episodes discussing **Deep Dive** (161 episodes):
 
+- [Same job title, totally different expectations #ai #career #futureofwork](../episodes/2026-12-03-same-job-title-totally-different-expectations-ai-career-futureofwork/transcript.md) (2026-12-03)
 - [AI is making you faster at a job you never wanted #ai #careers #futureofwork](../episodes/2026-11-28-ai-is-making-you-faster-at-a-job-you-never-wanted-ai-careers-futureofwork/transcript.md) (2026-11-28)
 - [Why Gemini 4 feels better than ChatGPT 6.2 #gemini #openai](../episodes/2026-11-26-why-gemini-4-feels-better-than-chatgpt-62-gemini-openai/transcript.md) (2026-11-26)
 - [The AI bubble is bigger than you think ⚠️ Jensen is back! #investing #stocks #shorts](../episodes/2026-11-24-the-ai-bubble-is-bigger-than-you-think-jensen-is-back-investing-stocks-shorts/transcript.md) (2026-11-24)
