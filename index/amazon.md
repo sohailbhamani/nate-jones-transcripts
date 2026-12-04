@@ -1,7 +1,8 @@
 # Amazon
 
-Episodes discussing **Amazon** (123 episodes):
+Episodes discussing **Amazon** (124 episodes):
 
+- [Why we need to rebuild the internet #tech #quantum #innovation](../episodes/2026-12-03-why-we-need-to-rebuild-the-internet-tech-quantum-innovation/transcript.md) (2026-12-03)
 - [Nvidia Took Jensen Back. Don't Expect Cheaper Laptops In 2027.](../episodes/2026-11-25-nvidia-took-jensen-back-dont-expect-cheaper-laptops-in-2027/transcript.md) (2026-11-25)
 - [AI Just Got Cheaper. Here's Why That's a Problem for NVIDIA.](../episodes/2026-11-16-ai-just-got-cheaper-heres-why-thats-a-problem-for-nvidia/transcript.md) (2026-11-16)
 - [The Future Of The Internet Isn't Open For Your Agent. Muse, Dots And Claude Duet Will Find Out.](../episodes/2026-10-31-the-future-of-the-internet-isnt-open-for-your-agent-muse-dots-and-claude-duet-wi/transcript.md) (2026-10-31)

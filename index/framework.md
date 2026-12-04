@@ -1,7 +1,8 @@
 # Framework
 
-Episodes discussing **Framework** (234 episodes):
+Episodes discussing **Framework** (235 episodes):
 
+- [Did AI just break encryption? ⚠️  What the NSA warning means for you. #ai #quantum #cybersecurity](../episodes/2026-12-04-did-ai-just-break-encryption-what-the-nsa-warning-means-for-you-ai-quantum-cyber/transcript.md) (2026-12-04)
 - [Stop Hitting Try Again on Weird AI Answers (Do This Instead)](../episodes/2026-11-29-stop-hitting-try-again-on-weird-ai-answers-do-this-instead/transcript.md) (2026-11-29)
 - [The Robot Brain Might Already Exist. It's A Coding Agent.](../episodes/2026-11-18-the-robot-brain-might-already-exist-its-a-coding-agent/transcript.md) (2026-11-18)
 - [Why Your Company Doesn't Need the Most Expensive AI Model](../episodes/2026-11-15-why-your-company-doesnt-need-the-most-expensive-ai-model/transcript.md) (2026-11-15)

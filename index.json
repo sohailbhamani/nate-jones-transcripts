@@ -1,10 +1,44 @@
 {
-  "total_videos": 907,
+  "total_videos": 909,
   "date_range": {
-    "newest": "2026-12-03",
+    "newest": "2026-12-04",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Did AI just break encryption? \u26a0\ufe0f  What the NSA warning means for you. #ai #quantum #cybersecurity",
+      "video_id": "05sM59UnZa0",
+      "youtube_url": "https://www.youtube.com/watch?v=05sM59UnZa0",
+      "publish_date": "2026-12-04",
+      "duration": "2:58",
+      "duration_seconds": 178,
+      "view_count": 7364,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "The NSA told organizations to move to post-quantum encryption right away, after AI companies privately reported discoveries that affect some of the encryption we use today. Nobody has said publicly what they found.\n\nI break down the two locks most of the web runs on. RSA is a multiplication puzzle. The key is two prime numbers multiplied together, and it holds because working backward to those two primes is very hard. Elliptic curves are a jumping puzzle. You hop along a curve and keep the number of jumps secret. If AI has found shortcuts on either one, we have to move to post-quantum encryption. Anthropic also has a result hinting that lattice-based post-quantum methods may be weaker than we thought, though the NSA isn't calling them vulnerable.\n\nWhat you can do: keep your software and devices up to date, keep printed copies of your bank statements, and keep 24 to 72 hours of food and water on hand. The server-side fix is on the companies that run the web.\n\nMy best guess: the labs and the government are handling this responsibly, and we muddle through to a more secure internet. The risk is real.\n\nSubscribe for weekly AI strategy breakdowns, and tell me in the comments what you're doing to get ready.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [],
+      "content_type": "Framework",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "products": [
+          "Make"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "#ai #quantum #cybersecurity\nThe NSA issued an unprecedented warning that we have to immediately move to postquantum cryptography"
+      ],
+      "transcript_chars": 2856,
+      "folder": "2026-12-04-did-ai-just-break-encryption-what-the-nsa-warning-means-for-you-ai-quantum-cyber"
+    },
     {
       "title": "Same job title, totally different expectations #ai #career #futureofwork",
       "video_id": "R7urWnxO7vk",
@@ -42,6 +76,50 @@
       ],
       "transcript_chars": 363,
       "folder": "2026-12-03-same-job-title-totally-different-expectations-ai-career-futureofwork"
+    },
+    {
+      "title": "Why we need to rebuild the internet #tech #quantum #innovation",
+      "video_id": "ya5GKwNIWqQ",
+      "youtube_url": "https://www.youtube.com/watch?v=ya5GKwNIWqQ",
+      "publish_date": "2026-12-03",
+      "duration": "2:23",
+      "duration_seconds": 143,
+      "view_count": 37388,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Post-quantum encryption is becoming a necessity as current internet standards face new vulnerabilities. Learn how this shift secures your digital life.\n\nMost of the data we rely on daily, from bank transactions to private emails, is protected by math problems that computers are quickly becoming strong enough to solve. The NSA has issued a clear warning that we must move toward post-quantum encryption to stay ahead of these emerging threats. This video explains why the transition is happening now and what it means for the security of your sensitive information.\n\nWe break down how current standards function and why their reliance on specific computational hardness is no longer enough to guarantee safety. Understanding these internet encryption risks is essential for anyone managing digital assets or sensitive communications. By moving to modern standards, we can protect our infrastructure from the next generation of computing power.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think your current security practices are ready for the quantum era.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "post-quantum encryption",
+        "internet encryption",
+        "data security",
+        "NSA",
+        "encryption",
+        "cyber security",
+        "data privacy",
+        "cybersecurity"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Google",
+          "Amazon"
+        ],
+        "people": [],
+        "products": [],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# Why we need to rebuild the internet #tech #quantum #innovation\ninternet as we know it is over"
+      ],
+      "transcript_chars": 2601,
+      "folder": "2026-12-03-why-we-need-to-rebuild-the-internet-tech-quantum-innovation"
     },
     {
       "title": "The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.",

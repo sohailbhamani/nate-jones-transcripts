@@ -1,7 +1,8 @@
 # Google
 
-Episodes discussing **Google** (316 episodes):
+Episodes discussing **Google** (317 episodes):
 
+- [Why we need to rebuild the internet #tech #quantum #innovation](../episodes/2026-12-03-why-we-need-to-rebuild-the-internet-tech-quantum-innovation/transcript.md) (2026-12-03)
 - [The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.](../episodes/2026-12-02-the-app-era-is-ending-even-salesforce-says-you-might-never-need-to-log-in-again/transcript.md) (2026-12-02)
 - [Why Gemini 4 feels better than ChatGPT 6.2 #gemini #openai](../episodes/2026-11-26-why-gemini-4-feels-better-than-chatgpt-62-gemini-openai/transcript.md) (2026-11-26)
 - [GPT-6.2 Astra got brutal reviews. Gemini 4 Neon got raves. Here's why both are right.](../episodes/2026-11-23-gpt-62-astra-got-brutal-reviews-gemini-4-neon-got-raves-heres-why-both-are-right/transcript.md) (2026-11-23)

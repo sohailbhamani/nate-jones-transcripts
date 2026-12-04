@@ -1,7 +1,9 @@
 # Openai
 
-Episodes discussing **Openai** (375 episodes):
+Episodes discussing **Openai** (377 episodes):
 
+- [Did AI just break encryption? ⚠️  What the NSA warning means for you. #ai #quantum #cybersecurity](../episodes/2026-12-04-did-ai-just-break-encryption-what-the-nsa-warning-means-for-you-ai-quantum-cyber/transcript.md) (2026-12-04)
+- [Why we need to rebuild the internet #tech #quantum #innovation](../episodes/2026-12-03-why-we-need-to-rebuild-the-internet-tech-quantum-innovation/transcript.md) (2026-12-03)
 - [The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.](../episodes/2026-12-02-the-app-era-is-ending-even-salesforce-says-you-might-never-need-to-log-in-again/transcript.md) (2026-12-02)
 - [Why Gemini 4 feels better than ChatGPT 6.2 #gemini #openai](../episodes/2026-11-26-why-gemini-4-feels-better-than-chatgpt-62-gemini-openai/transcript.md) (2026-11-26)
 - [Nvidia Took Jensen Back. Don't Expect Cheaper Laptops In 2027.](../episodes/2026-11-25-nvidia-took-jensen-back-dont-expect-cheaper-laptops-in-2027/transcript.md) (2026-11-25)

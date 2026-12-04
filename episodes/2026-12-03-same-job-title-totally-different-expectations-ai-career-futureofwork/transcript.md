@@ -29,6 +29,7 @@ yt_tags:
   - "future of work"
 
 
+
 # AI-enriched metadata
 content_type: "Deep Dive"
 primary_topic: "Career"
