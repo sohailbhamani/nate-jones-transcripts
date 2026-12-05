@@ -1,28 +1,28 @@
 # Nate B Jones Podcast Index
 
-Index of 909 episodes across 121 topics.
+Index of 910 episodes across 121 topics.
 
 ## Topics
 
-- [Frameworks](frameworks.md) (693 episodes)
+- [Frameworks](frameworks.md) (694 episodes)
 - [Ai Tools](ai-tools.md) (628 episodes)
-- [Make](make.md) (626 episodes)
-- [Ai Strategy](ai-strategy.md) (596 episodes)
-- [Coding](coding.md) (534 episodes)
-- [Product Management](product-management.md) (508 episodes)
+- [Make](make.md) (627 episodes)
+- [Ai Strategy](ai-strategy.md) (597 episodes)
+- [Coding](coding.md) (535 episodes)
+- [Product Management](product-management.md) (509 episodes)
 - [Ai News](ai-news.md) (445 episodes)
-- [Anthropic](anthropic.md) (424 episodes)
+- [Anthropic](anthropic.md) (425 episodes)
 - [Ai Agents](ai-agents.md) (411 episodes)
-- [Career](career.md) (400 episodes)
+- [Career](career.md) (401 episodes)
 - [Claude](claude.md) (396 episodes)
-- [Openai](openai.md) (377 episodes)
-- [Workflows](workflows.md) (364 episodes)
-- [Leadership](leadership.md) (357 episodes)
-- [Tutorials](tutorials.md) (345 episodes)
-- [Google](google.md) (317 episodes)
+- [Openai](openai.md) (378 episodes)
+- [Workflows](workflows.md) (365 episodes)
+- [Leadership](leadership.md) (358 episodes)
+- [Tutorials](tutorials.md) (346 episodes)
+- [Google](google.md) (318 episodes)
 - [Tutorial](tutorial.md) (290 episodes)
 - [Prompting](prompting.md) (255 episodes)
-- [Framework](framework.md) (235 episodes)
+- [Framework](framework.md) (236 episodes)
 - [Gemini](gemini.md) (176 episodes)
 - [News Roundup](news-roundup.md) (175 episodes)
 - [Microsoft](microsoft.md) (174 episodes)

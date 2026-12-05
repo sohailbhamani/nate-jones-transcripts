@@ -1,7 +1,8 @@
 # Anthropic
 
-Episodes discussing **Anthropic** (424 episodes):
+Episodes discussing **Anthropic** (425 episodes):
 
+- [If You're Scared AI Will End Humanity, Watch This](../episodes/2026-12-04-if-youre-scared-ai-will-end-humanity-watch-this/transcript.md) (2026-12-04)
 - [Same job title, totally different expectations #ai #career #futureofwork](../episodes/2026-12-03-same-job-title-totally-different-expectations-ai-career-futureofwork/transcript.md) (2026-12-03)
 - [Why we need to rebuild the internet #tech #quantum #innovation](../episodes/2026-12-03-why-we-need-to-rebuild-the-internet-tech-quantum-innovation/transcript.md) (2026-12-03)
 - [The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.](../episodes/2026-12-02-the-app-era-is-ending-even-salesforce-says-you-might-never-need-to-log-in-again/transcript.md) (2026-12-02)

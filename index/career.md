@@ -1,7 +1,8 @@
 # Career
 
-Episodes discussing **Career** (400 episodes):
+Episodes discussing **Career** (401 episodes):
 
+- [If You're Scared AI Will End Humanity, Watch This](../episodes/2026-12-04-if-youre-scared-ai-will-end-humanity-watch-this/transcript.md) (2026-12-04)
 - [Same job title, totally different expectations #ai #career #futureofwork](../episodes/2026-12-03-same-job-title-totally-different-expectations-ai-career-futureofwork/transcript.md) (2026-12-03)
 - [The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.](../episodes/2026-12-02-the-app-era-is-ending-even-salesforce-says-you-might-never-need-to-log-in-again/transcript.md) (2026-12-02)
 - [How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.](../episodes/2026-12-01-how-to-survive-the-next-year-of-ai-at-work-10-changes-im-seeing-inside-companies/transcript.md) (2026-12-01)
