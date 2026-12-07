@@ -1,7 +1,8 @@
 # Opinion
 
-Episodes discussing **Opinion** (41 episodes):
+Episodes discussing **Opinion** (42 episodes):
 
+- [Get Paid up to $8k/Month by OpenAI to help small businesses #ai #business #sidehustle](../episodes/2026-12-07-get-paid-up-to-8kmonth-by-openai-to-help-small-businesses-ai-business-sidehustle/transcript.md) (2026-12-07)
 - [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)
 - [The One Move AI Can't Teach You 🧠 #creativity #ai #shorts](../episodes/2026-11-30-the-one-move-ai-cant-teach-you-creativity-ai-shorts/transcript.md) (2026-11-30)
 - [Nvidia Took Jensen Back. Don't Expect Cheaper Laptops In 2027.](../episodes/2026-11-25-nvidia-took-jensen-back-dont-expect-cheaper-laptops-in-2027/transcript.md) (2026-11-25)

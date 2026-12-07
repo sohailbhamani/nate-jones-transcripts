@@ -1,13 +1,13 @@
 # Nate B Jones Podcast Index
 
-Index of 912 episodes across 121 topics.
+Index of 913 episodes across 121 topics.
 
 ## Topics
 
 - [Frameworks](frameworks.md) (695 episodes)
 - [Ai Tools](ai-tools.md) (629 episodes)
-- [Make](make.md) (628 episodes)
-- [Ai Strategy](ai-strategy.md) (599 episodes)
+- [Make](make.md) (629 episodes)
+- [Ai Strategy](ai-strategy.md) (600 episodes)
 - [Coding](coding.md) (536 episodes)
 - [Product Management](product-management.md) (510 episodes)
 - [Ai News](ai-news.md) (446 episodes)
@@ -15,7 +15,7 @@ Index of 912 episodes across 121 topics.
 - [Ai Agents](ai-agents.md) (412 episodes)
 - [Career](career.md) (402 episodes)
 - [Claude](claude.md) (396 episodes)
-- [Openai](openai.md) (379 episodes)
+- [Openai](openai.md) (380 episodes)
 - [Workflows](workflows.md) (365 episodes)
 - [Leadership](leadership.md) (359 episodes)
 - [Tutorials](tutorials.md) (347 episodes)
@@ -52,7 +52,7 @@ Index of 912 episodes across 121 topics.
 - [Aws](aws.md) (45 episodes)
 - [Stripe](stripe.md) (44 episodes)
 - [Lovable](lovable.md) (44 episodes)
-- [Opinion](opinion.md) (41 episodes)
+- [Opinion](opinion.md) (42 episodes)
 - [Linkedin](linkedin.md) (41 episodes)
 - [Notion](notion.md) (36 episodes)
 - [Computer Use](computer-use.md) (36 episodes)

@@ -1,10 +1,53 @@
 {
-  "total_videos": 912,
+  "total_videos": 913,
   "date_range": {
-    "newest": "2026-12-06",
+    "newest": "2026-12-07",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Get Paid up to $8k/Month by OpenAI to help small businesses #ai #business #sidehustle",
+      "video_id": "kbmVuZqhg00",
+      "youtube_url": "https://www.youtube.com/watch?v=kbmVuZqhg00",
+      "publish_date": "2026-12-07",
+      "duration": "1:16",
+      "duration_seconds": 76,
+      "view_count": 6120,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "OpenAI is paying up to $8,000 per month for AI integration experts to help small businesses modernize their operations.\n\nThis program is designed to bridge the gap between complex technology and the practical needs of local companies. If you have the expertise to implement automation and software solutions, this initiative provides a clear path to get paid for your services while solving real-world business challenges.\n\nWe break down how the application process works and what qualifications are required to participate. Understanding this AI integration opportunity is essential for consultants looking to scale their impact. By connecting technical talent with small businesses, you can help close the digital divide and build a sustainable consultancy practice.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think this payment model will set a new standard for freelance consulting.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "AI integration",
+        "small businesses",
+        "consulting",
+        "automation",
+        "openai",
+        "ai for small business",
+        "make money with ai",
+        "openai openworks"
+      ],
+      "content_type": "Opinion",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Executives"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "products": [
+          "Make"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# Get Paid up to $8k/Month by OpenAI to help small businesses #ai #business #sidehustle\nWould you like to make $8,000 a month"
+      ],
+      "transcript_chars": 1315,
+      "folder": "2026-12-07-get-paid-up-to-8kmonth-by-openai-to-help-small-businesses-ai-business-sidehustle"
+    },
     {
       "title": "Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.",
       "video_id": "lPizO6OsJv0",

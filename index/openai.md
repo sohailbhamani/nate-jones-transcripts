@@ -1,7 +1,8 @@
 # Openai
 
-Episodes discussing **Openai** (379 episodes):
+Episodes discussing **Openai** (380 episodes):
 
+- [Get Paid up to $8k/Month by OpenAI to help small businesses #ai #business #sidehustle](../episodes/2026-12-07-get-paid-up-to-8kmonth-by-openai-to-help-small-businesses-ai-business-sidehustle/transcript.md) (2026-12-07)
 - [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)
 - [Did AI just break encryption? ⚠️  What the NSA warning means for you. #ai #quantum #cybersecurity](../episodes/2026-12-04-did-ai-just-break-encryption-what-the-nsa-warning-means-for-you-ai-quantum-cyber/transcript.md) (2026-12-04)
 - [If You're Scared AI Will End Humanity, Watch This](../episodes/2026-12-04-if-youre-scared-ai-will-end-humanity-watch-this/transcript.md) (2026-12-04)

@@ -79,6 +79,7 @@ yt_tags:
   - "AI for business"
 
 
+
 # AI-enriched metadata
 content_type: "Opinion"
 primary_topic: "Career"
