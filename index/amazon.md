@@ -1,7 +1,8 @@
 # Amazon
 
-Episodes discussing **Amazon** (124 episodes):
+Episodes discussing **Amazon** (125 episodes):
 
+- [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)
 - [Why we need to rebuild the internet #tech #quantum #innovation](../episodes/2026-12-03-why-we-need-to-rebuild-the-internet-tech-quantum-innovation/transcript.md) (2026-12-03)
 - [Nvidia Took Jensen Back. Don't Expect Cheaper Laptops In 2027.](../episodes/2026-11-25-nvidia-took-jensen-back-dont-expect-cheaper-laptops-in-2027/transcript.md) (2026-11-25)
 - [AI Just Got Cheaper. Here's Why That's a Problem for NVIDIA.](../episodes/2026-11-16-ai-just-got-cheaper-heres-why-thats-a-problem-for-nvidia/transcript.md) (2026-11-16)

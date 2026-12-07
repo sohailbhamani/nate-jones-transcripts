@@ -1,7 +1,8 @@
 # Ai Tools
 
-Episodes discussing **Ai Tools** (628 episodes):
+Episodes discussing **Ai Tools** (629 episodes):
 
+- [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)
 - [Did AI just break encryption? ⚠️  What the NSA warning means for you. #ai #quantum #cybersecurity](../episodes/2026-12-04-did-ai-just-break-encryption-what-the-nsa-warning-means-for-you-ai-quantum-cyber/transcript.md) (2026-12-04)
 - [Same job title, totally different expectations #ai #career #futureofwork](../episodes/2026-12-03-same-job-title-totally-different-expectations-ai-career-futureofwork/transcript.md) (2026-12-03)
 - [Why we need to rebuild the internet #tech #quantum #innovation](../episodes/2026-12-03-why-we-need-to-rebuild-the-internet-tech-quantum-innovation/transcript.md) (2026-12-03)

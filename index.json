@@ -1,10 +1,77 @@
 {
-  "total_videos": 911,
+  "total_videos": 912,
   "date_range": {
-    "newest": "2026-12-05",
+    "newest": "2026-12-06",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.",
+      "video_id": "lPizO6OsJv0",
+      "youtube_url": "https://www.youtube.com/watch?v=lPizO6OsJv0",
+      "publish_date": "2026-12-06",
+      "duration": "15:52",
+      "duration_seconds": 952,
+      "view_count": 15985,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Leopold Aschenbrenner's AI 2027 predictions bet that smarter models will solve AI adoption on their own. I work on AI adoption every day, and I think he's confusing a model getting smarter with businesses actually changing. Benedict Evans is far more convincing about how that change happens.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/aschenbrenner-ai-2027-predictions?utm_source=youtube&utm_medium=video&utm_campaign=aschenbrenner-ai-2027-predictions-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=aschenbrenner-ai-2027-predictions-launch&utm_content=description\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb Newsletter: https://natesnewsletter.substack.com/subscribe?utm_source=youtube&utm_medium=video&utm_campaign=free-to-paid&utm_content=description\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nWhat's really happening when AI models get smarter but companies don't change?\n\nThe common story is that a smarter model will solve adoption by itself, but the real question is who does the work of changing how the business delivers.\n\nIn this video, I share the inside scoop on Aschenbrenner's investor letter versus Evans's AI Questions deck:\n\n- Why Aschenbrenner is long Anthropic and bearish on NVIDIA\n- How his letter gets to a trillion-dollar AI run rate in 2027\n- What Evans's supermarket example says about changing how a business works\n- Where a late delivery shows what AI agents still can't fix\n\nModels will keep getting smarter, and the companies that benefit will be the ones whose people do the hard work of changing how they serve customers.\n\nChapters:\n00:00 Aschenbrenner's bet against company expertise\n00:19 Wait for a better model or change how you work\n01:11 AI speeding up AI and the trillion dollar bet\n03:29 Long Anthropic and bearish on NVIDIA\n04:44 Evans on who keeps the AI money\n06:03 Why giving everyone ChatGPT changes little\n07:52 What happens when agents shop for customers\n08:44 Diffusion is not transformation\n09:57 Granting him the powerful agents\n11:29 Why didn't Einstein build Walmart\n12:33 The late delivery problem\n15:06 The third voice the Valley isn't hearing\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n",
+      "yt_tags": [
+        "nate b jones",
+        "nate jones",
+        "artificial intelligence",
+        "AI",
+        "AI news",
+        "AI tools",
+        "machine learning",
+        "generative AI",
+        "ChatGPT",
+        "Claude",
+        "AI prompts",
+        "AI strategy",
+        "tech news",
+        "Leopold Aschenbrenner",
+        "Benedict Evans",
+        "AI adoption",
+        "AI agents",
+        "Anthropic",
+        "NVIDIA",
+        "AI 2027 predictions",
+        "situational awareness",
+        "AI for business"
+      ],
+      "content_type": "Opinion",
+      "primary_topic": "Career",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Microsoft",
+          "Amazon",
+          "Nvidia",
+          "Salesforce",
+          "X"
+        ],
+        "people": [
+          "Leopold Aschenbrenner"
+        ],
+        "products": [
+          "Make"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change"
+      ],
+      "transcript_chars": 17863,
+      "folder": "2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change"
+    },
     {
       "title": "How to hack the world (theoretically) #cybersecurity #math #computerscience",
       "video_id": "J2__mDyrqs8",

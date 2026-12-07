@@ -1,7 +1,8 @@
 # Opinion
 
-Episodes discussing **Opinion** (40 episodes):
+Episodes discussing **Opinion** (41 episodes):
 
+- [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)
 - [The One Move AI Can't Teach You 🧠 #creativity #ai #shorts](../episodes/2026-11-30-the-one-move-ai-cant-teach-you-creativity-ai-shorts/transcript.md) (2026-11-30)
 - [Nvidia Took Jensen Back. Don't Expect Cheaper Laptops In 2027.](../episodes/2026-11-25-nvidia-took-jensen-back-dont-expect-cheaper-laptops-in-2027/transcript.md) (2026-11-25)
 - [I asked AI how smart I am. You should too #AI #ChatGPT #Claude #prompts #selfimprovement](../episodes/2026-10-17-i-asked-ai-how-smart-i-am-you-should-too-ai-chatgpt-claude-prompts-selfimproveme/transcript.md) (2026-10-17)
