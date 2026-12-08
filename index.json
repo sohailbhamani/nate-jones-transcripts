@@ -1,10 +1,86 @@
 {
-  "total_videos": 913,
+  "total_videos": 914,
   "date_range": {
-    "newest": "2026-12-07",
+    "newest": "2026-12-08",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)",
+      "video_id": "CbH_hTv5xfc",
+      "youtube_url": "https://www.youtube.com/watch?v=CbH_hTv5xfc",
+      "publish_date": "2026-12-08",
+      "duration": "18:56",
+      "duration_seconds": 1136,
+      "view_count": 9415,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "2027 AI predictions show the industry is fragmenting. Understanding the complex competitive landscape helps you avoid confusion.\n\nGoogle is currently competing with Anthropic while simultaneously supplying the computing resources that keep their models running. Meanwhile, NVIDIA continues to move chips despite the financial struggles faced by many of their buyers. If you view this as a single race with one winner, you are likely to be misled by the noise.\n\nMany significant AI developments next year will happen quietly or go unnoticed entirely. I break down why the financing of these buildouts is getting harder and how to navigate a market where the players are also partners. Expect a confusing year if you rely on standard narratives.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/future-of-ai-predictions?utm_source=youtube&utm_medium=video&utm_campaign=future-of-ai-predictions-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=future-of-ai-predictions-launch&utm_content=description\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb Newsletter: https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=future-of-ai-predictions-launch&utm_content=description\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nIn this video, I share the inside scoop on seven predictions for 2027:\n- Why the most important AI next year may never be sold publicly\n- How the Jevons paradox applies to tasks, not cheaper tokens\n- Where AI financing gets tighter, and why Oracle and SoftBank face pressure\n- Why the AI agent race shifts toward reliability and finished jobs\n\nCapable models will spread faster than products learn to take work off people, and that gap is where the building opportunity is.\n\nReal-time talking avatar on an M5 MacBook (mentioned at 07:09):\nhttps://www.storminthecastle.com/posts/avatar-voice-mac/\n\nChapters\n\n00:00 Why AI in 2027 is not one race\n00:58 Public releases become a terrible guide to progress\n02:53 The business of selling intelligence splits\n05:01 New kinds of work drive the next AI boom\n06:58 AI gets more useful as financing gets harder\n10:15 China's catch-up slows as American open models grow\n12:14 The fight over who holds business knowledge\n14:47 The agent race shifts to finished jobs\n17:03 How the seven predictions fit together\n18:19 Why you can let the rest go\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think the current funding model for model labs is sustainable.\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n",
+      "yt_tags": [
+        "2027 AI predictions",
+        "competitive landscape",
+        "AI buildout",
+        "NVIDIA",
+        "Anthropic",
+        "nate b jones",
+        "nate jones",
+        "artificial intelligence",
+        "AI",
+        "AI news",
+        "AI tools",
+        "machine learning",
+        "generative AI",
+        "ChatGPT",
+        "Claude",
+        "AI prompts",
+        "AI strategy",
+        "tech news",
+        "AI predictions 2027",
+        "future of AI",
+        "AI agents",
+        "Jevons paradox",
+        "Google",
+        "DeepSeek",
+        "open source AI",
+        "AI predictions for 2027",
+        "AI infrastructure financing"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "AI News",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers",
+        "Founders"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Google",
+          "Amazon",
+          "Nvidia",
+          "GitHub",
+          "Oracle"
+        ],
+        "people": [],
+        "products": [
+          "Claude",
+          "Gemini",
+          "Make",
+          "Projects"
+        ],
+        "models": [
+          "Gemini"
+        ]
+      },
+      "concepts": [],
+      "summary": [
+        "# 7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)\nGoogle is competing with Anthropic while helping supply the computers Anthropic runs on"
+      ],
+      "transcript_chars": 20064,
+      "folder": "2026-12-08-7-ai-predictions-for-2027-and-why-you-can-stop-chasing-every-release"
+    },
     {
       "title": "Get Paid up to $8k/Month by OpenAI to help small businesses #ai #business #sidehustle",
       "video_id": "kbmVuZqhg00",

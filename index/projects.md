@@ -1,7 +1,8 @@
 # Projects
 
-Episodes discussing **Projects** (128 episodes):
+Episodes discussing **Projects** (129 episodes):
 
+- [7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)](../episodes/2026-12-08-7-ai-predictions-for-2027-and-why-you-can-stop-chasing-every-release/transcript.md) (2026-12-08)
 - [How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.](../episodes/2026-12-01-how-to-survive-the-next-year-of-ai-at-work-10-changes-im-seeing-inside-companies/transcript.md) (2026-12-01)
 - [AI is making you faster at a job you never wanted #ai #careers #futureofwork](../episodes/2026-11-28-ai-is-making-you-faster-at-a-job-you-never-wanted-ai-careers-futureofwork/transcript.md) (2026-11-28)
 - [Is AI Just Making You Faster At A Job You Never Wanted? 4 Steps To Find A Better Use For It.](../episodes/2026-11-27-is-ai-just-making-you-faster-at-a-job-you-never-wanted-4-steps-to-find-a-better/transcript.md) (2026-11-27)

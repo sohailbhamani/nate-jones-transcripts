@@ -32,6 +32,7 @@ yt_tags:
   - "openai openworks"
 
 
+
 # AI-enriched metadata
 content_type: "Opinion"
 primary_topic: "AI Strategy"
