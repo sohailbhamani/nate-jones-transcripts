@@ -1,10 +1,47 @@
 {
-  "total_videos": 914,
+  "total_videos": 915,
   "date_range": {
-    "newest": "2026-12-08",
+    "newest": "2026-12-09",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "How to survive the AI career evolution #careertips #ai",
+      "video_id": "PZc9_cGi_38",
+      "youtube_url": "https://www.youtube.com/watch?v=PZc9_cGi_38",
+      "publish_date": "2026-12-09",
+      "duration": "0:45",
+      "duration_seconds": 45,
+      "view_count": 1635,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Careers in 2027 are evolving as AI forces you to move beyond simple content generation. Learn the skills that actually matter.\n\nThe focus in professional environments is shifting away from using models to produce output and toward constructing reasoned responses. This video breaks down why true understanding and the ability to articulate complex tradeoffs are the new requirements for staying relevant. If you rely solely on AI to generate content, you are missing the core shift in what employers now prioritize.\n\nTo build a sustainable career in 2027, you must prove you can explain results without constantly referencing the tools you used. This requires deep domain expertise and the capacity to manage the logic behind your work. We look at how to master these AI strategy shifts so you can offer value that machines cannot replicate.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you are prioritizing technical tools or critical thinking in your current role.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "careers in 2027",
+        "AI strategy",
+        "professional development",
+        "domain expertise",
+        "future of work",
+        "ai layoffs"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "Career",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers"
+      ],
+      "entities": {
+        "companies": [],
+        "people": [],
+        "products": [],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# How to survive the AI career evolution #careertips #ai\nAnd so increasingly, it's not about whether you can use the model to generate code or whether you can use the model to get an answer or whethe"
+      ],
+      "transcript_chars": 770,
+      "folder": "2026-12-09-how-to-survive-the-ai-career-evolution-careertips-ai"
+    },
     {
       "title": "7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)",
       "video_id": "CbH_hTv5xfc",

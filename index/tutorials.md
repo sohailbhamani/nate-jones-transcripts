@@ -1,7 +1,8 @@
 # Tutorials
 
-Episodes discussing **Tutorials** (348 episodes):
+Episodes discussing **Tutorials** (349 episodes):
 
+- [How to survive the AI career evolution #careertips #ai](../episodes/2026-12-09-how-to-survive-the-ai-career-evolution-careertips-ai/transcript.md) (2026-12-09)
 - [7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)](../episodes/2026-12-08-7-ai-predictions-for-2027-and-why-you-can-stop-chasing-every-release/transcript.md) (2026-12-08)
 - [How to hack the world (theoretically) #cybersecurity #math #computerscience](../episodes/2026-12-05-how-to-hack-the-world-theoretically-cybersecurity-math-computerscience/transcript.md) (2026-12-05)
 - [If You're Scared AI Will End Humanity, Watch This](../episodes/2026-12-04-if-youre-scared-ai-will-end-humanity-watch-this/transcript.md) (2026-12-04)

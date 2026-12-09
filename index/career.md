@@ -1,7 +1,8 @@
 # Career
 
-Episodes discussing **Career** (402 episodes):
+Episodes discussing **Career** (403 episodes):
 
+- [How to survive the AI career evolution #careertips #ai](../episodes/2026-12-09-how-to-survive-the-ai-career-evolution-careertips-ai/transcript.md) (2026-12-09)
 - [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)
 - [If You're Scared AI Will End Humanity, Watch This](../episodes/2026-12-04-if-youre-scared-ai-will-end-humanity-watch-this/transcript.md) (2026-12-04)
 - [Same job title, totally different expectations #ai #career #futureofwork](../episodes/2026-12-03-same-job-title-totally-different-expectations-ai-career-futureofwork/transcript.md) (2026-12-03)

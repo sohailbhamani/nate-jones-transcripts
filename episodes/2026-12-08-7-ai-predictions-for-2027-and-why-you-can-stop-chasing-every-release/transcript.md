@@ -87,6 +87,7 @@ yt_tags:
   - "AI infrastructure financing"
 
 
+
 # AI-enriched metadata
 content_type: "Tutorial"
 primary_topic: "AI News"
