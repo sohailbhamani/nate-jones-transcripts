@@ -1,7 +1,8 @@
 # Codex
 
-Episodes discussing **Codex** (71 episodes):
+Episodes discussing **Codex** (72 episodes):
 
+- [Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?](../episodes/2026-12-10-your-boss-wants-an-ai-swarm-because-anthropic-used-16-agents-to-build-a-compiler/transcript.md) (2026-12-10)
 - [Stop Hitting Try Again on Weird AI Answers (Do This Instead)](../episodes/2026-11-29-stop-hitting-try-again-on-weird-ai-answers-do-this-instead/transcript.md) (2026-11-29)
 - [GPT-6.2 Astra got brutal reviews. Gemini 4 Neon got raves. Here's why both are right.](../episodes/2026-11-23-gpt-62-astra-got-brutal-reviews-gemini-4-neon-got-raves-heres-why-both-are-right/transcript.md) (2026-11-23)
 - [Anthropic Ran 1,000 AI Agents For 8 Days. Yours Still Needs The Same Thing Explained Again.](../episodes/2026-11-20-anthropic-ran-1000-ai-agents-for-8-days-yours-still-needs-the-same-thing-explain/transcript.md) (2026-11-20)

@@ -1,7 +1,8 @@
 # Openai
 
-Episodes discussing **Openai** (381 episodes):
+Episodes discussing **Openai** (382 episodes):
 
+- [Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?](../episodes/2026-12-10-your-boss-wants-an-ai-swarm-because-anthropic-used-16-agents-to-build-a-compiler/transcript.md) (2026-12-10)
 - [7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)](../episodes/2026-12-08-7-ai-predictions-for-2027-and-why-you-can-stop-chasing-every-release/transcript.md) (2026-12-08)
 - [Get Paid up to $8k/Month by OpenAI to help small businesses #ai #business #sidehustle](../episodes/2026-12-07-get-paid-up-to-8kmonth-by-openai-to-help-small-businesses-ai-business-sidehustle/transcript.md) (2026-12-07)
 - [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)

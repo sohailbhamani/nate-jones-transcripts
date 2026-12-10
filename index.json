@@ -1,10 +1,72 @@
 {
-  "total_videos": 915,
+  "total_videos": 916,
   "date_range": {
-    "newest": "2026-12-09",
+    "newest": "2026-12-10",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?",
+      "video_id": "E-4eMhOksto",
+      "youtube_url": "https://www.youtube.com/watch?v=E-4eMhOksto",
+      "publish_date": "2026-12-10",
+      "duration": "15:46",
+      "duration_seconds": 946,
+      "view_count": 13137,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "When does multi-agent AI actually help a business, and when does an AI agent swarm just get organized around the wrong answer? Six rules for telling the difference before you pay for more agents.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/when-to-use-multi-agent-ai?utm_source=youtube&utm_medium=video&utm_campaign=when-to-use-multi-agent-ai-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=when-to-use-multi-agent-ai-launch&utm_content=description\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb Newsletter: https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=when-to-use-multi-agent-ai-launch&utm_content=description\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nWhat's really happening inside the push for AI agent swarms?\n\nThe common story is that your hardest business problem just needs more intelligence, but the real question is what each extra agent adds.\n\nIn this video, I share the inside scoop on where AI swarms pay off and where they don't:\n- Why dependencies cap how much any swarm can speed up work\n- What makes 100 agents worth more than one agent run 100 times\n- How swarms reward hack, and why another agent's check isn't enough\n- Where the bottleneck moves once agents make one step faster\n\nSwarms earn their cost on a narrow set of problems, so find out which of yours fit before you buy more agents.\n\nChapters:\n00:00 Why AI swarms are overpromised\n00:40 What the labs have built with swarms\n01:20 What an AI agent swarm actually is\n02:42 Rule 1: divide work only where dependencies allow\n05:08 Rule 2: extra agents must explore something different\n06:48 Rule 3: discoveries have to help other agents\n08:23 Rule 4: feedback decides what the swarm improves\n10:07 Rule 5: correct pieces have to work together\n12:00 Rule 6: speed moves the bottleneck\n13:19 How to set up work for multi-agent AI\n14:35 Swarms are a 10% use case, not an 80% one\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n",
+      "yt_tags": [
+        "nate b jones",
+        "nate jones",
+        "artificial intelligence",
+        "AI",
+        "AI news",
+        "AI tools",
+        "machine learning",
+        "generative AI",
+        "ChatGPT",
+        "Claude",
+        "AI prompts",
+        "AI strategy",
+        "tech news",
+        "AI agents",
+        "AI swarms",
+        "multi-agent AI",
+        "agent swarm",
+        "Anthropic",
+        "Codex",
+        "when to use multi-agent AI",
+        "multi agent system",
+        "AI for business"
+      ],
+      "content_type": "Framework",
+      "primary_topic": "AI Agents",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic"
+        ],
+        "people": [],
+        "products": [
+          "Claude",
+          "Codex",
+          "Make"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler"
+      ],
+      "transcript_chars": 16343,
+      "folder": "2026-12-10-your-boss-wants-an-ai-swarm-because-anthropic-used-16-agents-to-build-a-compiler"
+    },
     {
       "title": "How to survive the AI career evolution #careertips #ai",
       "video_id": "PZc9_cGi_38",

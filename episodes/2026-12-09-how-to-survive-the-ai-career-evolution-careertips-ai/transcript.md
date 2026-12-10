@@ -30,6 +30,7 @@ yt_tags:
   - "ai layoffs"
 
 
+
 # AI-enriched metadata
 content_type: "Tutorial"
 primary_topic: "Career"

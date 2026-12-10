@@ -1,7 +1,8 @@
 # Claude
 
-Episodes discussing **Claude** (397 episodes):
+Episodes discussing **Claude** (398 episodes):
 
+- [Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?](../episodes/2026-12-10-your-boss-wants-an-ai-swarm-because-anthropic-used-16-agents-to-build-a-compiler/transcript.md) (2026-12-10)
 - [7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)](../episodes/2026-12-08-7-ai-predictions-for-2027-and-why-you-can-stop-chasing-every-release/transcript.md) (2026-12-08)
 - [Same job title, totally different expectations #ai #career #futureofwork](../episodes/2026-12-03-same-job-title-totally-different-expectations-ai-career-futureofwork/transcript.md) (2026-12-03)
 - [The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.](../episodes/2026-12-02-the-app-era-is-ending-even-salesforce-says-you-might-never-need-to-log-in-again/transcript.md) (2026-12-02)
