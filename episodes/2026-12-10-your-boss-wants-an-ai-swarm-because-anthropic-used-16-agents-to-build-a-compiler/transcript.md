@@ -77,6 +77,7 @@ yt_tags:
   - "AI for business"
 
 
+
 # AI-enriched metadata
 content_type: "Framework"
 primary_topic: "AI Agents"
