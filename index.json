@@ -1,10 +1,81 @@
 {
-  "total_videos": 916,
+  "total_videos": 917,
   "date_range": {
-    "newest": "2026-12-10",
+    "newest": "2026-12-13",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Lean Is The Discovery Of The Year (And It\u2019s Not Just Because Of Security)",
+      "video_id": "AXOGHQcxBY0",
+      "youtube_url": "https://www.youtube.com/watch?v=AXOGHQcxBY0",
+      "publish_date": "2026-12-13",
+      "duration": "18:57",
+      "duration_seconds": 1137,
+      "view_count": 10401,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "AI formal verification is moving fast, from a Lean proof of the Riemann hypothesis to AWS Project C2. Before it can check your business software, someone at your company has to state the rules it checks.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/ai-formal-verification?utm_source=youtube&utm_medium=video&utm_campaign=ai-formal-verification-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=ai-formal-verification-launch&utm_content=description\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb Newsletter: https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=ai-formal-verification-launch&utm_content=description\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nLean code formalization helps secure your software, but the hidden costs can derail your project. Learn why this tool matters.\n\nFormalizing code is a powerful way to increase security against modern cyber threats, and Lean leads the way in this space. While the technical advantages are clear, many teams fail to account for the heavy implementation expenses that follow the initial setup. This analysis covers why the process is more than just a software upgrade.\n\nI look at the trade-off between rigorous code security and the actual cost of maintenance. You will learn how to balance these formal methods with your budget to avoid common project pitfalls. If you are evaluating new ways to harden your codebase, understanding the true price of these tools is your first step.\n\nChapters:\n\n00:00 Why Lean is the business discovery of the year\n01:03 A Shopify job offer sent back in Lean\n02:38 The Riemann proof and what Lean can check\n03:32 What the proof checker cannot decide\n05:19 AWS Project C2 and the edge cases tests miss\n07:04 Who decides what correct means\n09:02 Never charge a customer twice\n10:32 Proving your software obeys the wrong thing\n12:20 Lean meets the US tax code\n13:13 What the tooling has to do\n15:52 What would prove me wrong\n16:45 Where to start inside a company\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think formal verification is worth the extra engineering time.\n",
+      "yt_tags": [
+        "Lean code formalization",
+        "software security",
+        "cyber threats",
+        "implementation expenses",
+        "nate b jones",
+        "nate jones",
+        "artificial intelligence",
+        "AI",
+        "AI news",
+        "AI tools",
+        "machine learning",
+        "generative AI",
+        "ChatGPT",
+        "Claude",
+        "AI prompts",
+        "AI strategy",
+        "tech news",
+        "Lean",
+        "formal verification",
+        "AI formal verification",
+        "AWS Project C2",
+        "Riemann hypothesis",
+        "Anthropic",
+        "business rules",
+        "secure software",
+        "cyber security",
+        "cybersecurity"
+      ],
+      "content_type": "News Roundup",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Shopify",
+          "AWS",
+          "Bolt"
+        ],
+        "people": [
+          "Toby Lutke"
+        ],
+        "products": [
+          "Claude",
+          "Make",
+          "Projects"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# Lean Is The Discovery Of The Year (And It\u2019s Not Just Because Of Security)\nI am so excited about Lean"
+      ],
+      "transcript_chars": 17534,
+      "folder": "2026-12-13-lean-is-the-discovery-of-the-year-and-its-not-just-because-of-security"
+    },
     {
       "title": "Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?",
       "video_id": "E-4eMhOksto",
