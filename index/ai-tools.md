@@ -1,7 +1,8 @@
 # Ai Tools
 
-Episodes discussing **Ai Tools** (631 episodes):
+Episodes discussing **Ai Tools** (632 episodes):
 
+- [Don't be an AI meat proxy 🤖 #ai #coding #tech](../episodes/2026-12-14-dont-be-an-ai-meat-proxy-ai-coding-tech/transcript.md) (2026-12-14)
 - [Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)](../episodes/2026-12-13-lean-is-the-discovery-of-the-year-and-its-not-just-because-of-security/transcript.md) (2026-12-13)
 - [Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?](../episodes/2026-12-10-your-boss-wants-an-ai-swarm-because-anthropic-used-16-agents-to-build-a-compiler/transcript.md) (2026-12-10)
 - [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)

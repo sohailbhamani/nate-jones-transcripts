@@ -1,7 +1,8 @@
 # Ai Strategy
 
-Episodes discussing **Ai Strategy** (603 episodes):
+Episodes discussing **Ai Strategy** (604 episodes):
 
+- [Don't be an AI meat proxy 🤖 #ai #coding #tech](../episodes/2026-12-14-dont-be-an-ai-meat-proxy-ai-coding-tech/transcript.md) (2026-12-14)
 - [Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)](../episodes/2026-12-13-lean-is-the-discovery-of-the-year-and-its-not-just-because-of-security/transcript.md) (2026-12-13)
 - [Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?](../episodes/2026-12-10-your-boss-wants-an-ai-swarm-because-anthropic-used-16-agents-to-build-a-compiler/transcript.md) (2026-12-10)
 - [7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)](../episodes/2026-12-08-7-ai-predictions-for-2027-and-why-you-can-stop-chasing-every-release/transcript.md) (2026-12-08)

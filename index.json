@@ -1,10 +1,50 @@
 {
-  "total_videos": 917,
+  "total_videos": 918,
   "date_range": {
-    "newest": "2026-12-13",
+    "newest": "2026-12-14",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Don't be an AI meat proxy \ud83e\udd16 #ai #coding #tech",
+      "video_id": "yFzWBOODNLk",
+      "youtube_url": "https://www.youtube.com/watch?v=yFzWBOODNLk",
+      "publish_date": "2026-12-14",
+      "duration": "0:43",
+      "duration_seconds": 43,
+      "view_count": 3231,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Stop acting as a meat proxy between your AI agents and production code! Learn how to maintain human agency in your workflow.\n\nWhen you delegate development to autonomous systems, it is tempting to let the software run unchecked. However, becoming a meat proxy means you are simply rubber-stamping changes without true oversight. This video breaks down why you must retain control over system decisions to ensure your code remains secure and functional.\n\nWe explore the dangers of automated agent workflows and how to implement a human-in-the-loop verification process. By approving every major system change, you ensure your development pipeline stays reliable as you scale. This approach helps you avoid the common pitfalls of blind automation while keeping your business logic intact.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you have encountered a situation where an agent made a change you did not approve.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "meat proxy",
+        "human agency",
+        "AI agents",
+        "production code",
+        "system decisions",
+        "ai",
+        "human in the loop",
+        "aws",
+        "aws reinvent 2026"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers"
+      ],
+      "entities": {
+        "companies": [],
+        "people": [],
+        "products": [],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# Don't be an AI meat proxy \ud83e\udd16 #ai #coding #tech\nIs the human just the code monkey that hits approve on the merge"
+      ],
+      "transcript_chars": 853,
+      "folder": "2026-12-14-dont-be-an-ai-meat-proxy-ai-coding-tech"
+    },
     {
       "title": "Lean Is The Discovery Of The Year (And It\u2019s Not Just Because Of Security)",
       "video_id": "AXOGHQcxBY0",

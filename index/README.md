@@ -1,18 +1,18 @@
 # Nate B Jones Podcast Index
 
-Index of 917 episodes across 121 topics.
+Index of 918 episodes across 121 topics.
 
 ## Topics
 
-- [Frameworks](frameworks.md) (699 episodes)
+- [Frameworks](frameworks.md) (700 episodes)
+- [Ai Tools](ai-tools.md) (632 episodes)
 - [Make](make.md) (632 episodes)
-- [Ai Tools](ai-tools.md) (631 episodes)
-- [Ai Strategy](ai-strategy.md) (603 episodes)
-- [Coding](coding.md) (539 episodes)
+- [Ai Strategy](ai-strategy.md) (604 episodes)
+- [Coding](coding.md) (540 episodes)
 - [Product Management](product-management.md) (511 episodes)
 - [Ai News](ai-news.md) (448 episodes)
 - [Anthropic](anthropic.md) (429 episodes)
-- [Ai Agents](ai-agents.md) (414 episodes)
+- [Ai Agents](ai-agents.md) (415 episodes)
 - [Career](career.md) (405 episodes)
 - [Claude](claude.md) (399 episodes)
 - [Openai](openai.md) (383 episodes)
@@ -20,7 +20,7 @@ Index of 917 episodes across 121 topics.
 - [Leadership](leadership.md) (360 episodes)
 - [Tutorials](tutorials.md) (350 episodes)
 - [Google](google.md) (319 episodes)
-- [Tutorial](tutorial.md) (293 episodes)
+- [Tutorial](tutorial.md) (294 episodes)
 - [Prompting](prompting.md) (256 episodes)
 - [Framework](framework.md) (237 episodes)
 - [Gemini](gemini.md) (177 episodes)
@@ -119,8 +119,8 @@ Index of 917 episodes across 121 topics.
 - [Ollama](ollama.md) (2 episodes)
 - [Palantir](palantir.md) (1 episodes)
 - [Anthropic Api](anthropic-api.md) (1 episodes)
-- [Duolingo](duolingo.md) (1 episodes)
 - [Fiverr](fiverr.md) (1 episodes)
+- [Duolingo](duolingo.md) (1 episodes)
 - [Qualcomm](qualcomm.md) (1 episodes)
 - [Raycast](raycast.md) (1 episodes)
 - [Pinecone](pinecone.md) (1 episodes)
