@@ -1,7 +1,8 @@
 # Prompting
 
-Episodes discussing **Prompting** (256 episodes):
+Episodes discussing **Prompting** (257 episodes):
 
+- [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [How to survive the AI career evolution #careertips #ai](../episodes/2026-12-09-how-to-survive-the-ai-career-evolution-careertips-ai/transcript.md) (2026-12-09)
 - [Stop Hitting Try Again on Weird AI Answers (Do This Instead)](../episodes/2026-11-29-stop-hitting-try-again-on-weird-ai-answers-do-this-instead/transcript.md) (2026-11-29)
 - [How hackable is your computer #blackoctober #cybersecurity](../episodes/2026-10-29-how-hackable-is-your-computer-blackoctober-cybersecurity/transcript.md) (2026-10-29)

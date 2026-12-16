@@ -1,10 +1,86 @@
 {
-  "total_videos": 918,
+  "total_videos": 919,
   "date_range": {
-    "newest": "2026-12-14",
+    "newest": "2026-12-15",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Why The AI Your Company Gave You Feels So Bad.",
+      "video_id": "oFqTwZolwws",
+      "youtube_url": "https://www.youtube.com/watch?v=oFqTwZolwws",
+      "publish_date": "2026-12-15",
+      "duration": "24:02",
+      "duration_seconds": 1442,
+      "view_count": 20649,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Using AI every day at work can still leave you far behind people with your job at other companies. Here's how to tell whether your company's Copilot, Gemini or Claude setup is limiting what you think AI can do, and how to keep learning anyway.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/ai-at-work-falling-behind?utm_source=youtube&utm_medium=video&utm_campaign=ai-at-work-falling-behind-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=ai-at-work-falling-behind-launch&utm_content=description\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb Newsletter: https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=ai-at-work-falling-behind-launch&utm_content=description\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nGuides from the video:\nTransformers: https://natesnewsletter.substack.com/p/transformersa-love-letter-to-a-new\nHow MCP works: https://natesnewsletter.substack.com/p/how-i-think-about-mcp-a-practical\n\nWhat's really happening when you and the person interviewing you both say \"I use AI every day\"?\n\nThe common story is that AI at work is overhyped, but the real question is what your company's setup ever let you test.\n\nIn this video, I share the inside scoop on how your company's AI setup shapes what you think AI can do:\n- Why the same Copilot logo can mean generic bullets or a usable agenda\n- How to check access, permissions and your own request before blaming the model\n- What a broken family calendar teaches you about tool calls and context\n- Where pushing for change at work ends and outgrowing your role begins\n\nYour company may take 18 months to sort out AI, and the people who start learning now on projects they care about will have a real head start when it does.\n\nChapters:\n00:00 What prototype?\n01:01 What your company enabled\n02:56 Same logo, different universe\n03:50 Three checks before you blame the model\n06:32 The adoption doom loop\n07:36 How curiosity beats another subscription\n09:17 What a broken calendar can teach you\n12:39 Bring the experiment back to work\n15:28 A six-month test for progress\n17:07 When to stay and when to leave\n18:52 The interview reality check\n22:10 Three guides for your first project\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n",
+      "yt_tags": [
+        "nate b jones",
+        "nate jones",
+        "artificial intelligence",
+        "AI",
+        "AI news",
+        "AI tools",
+        "machine learning",
+        "generative AI",
+        "ChatGPT",
+        "Claude",
+        "AI prompts",
+        "AI strategy",
+        "tech news",
+        "AI at work",
+        "Microsoft Copilot",
+        "Gemini",
+        "enterprise AI",
+        "AI adoption",
+        "learn AI skills",
+        "AI for work",
+        "future of work"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "Career",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "Anthropic",
+          "Google",
+          "Microsoft",
+          "Box",
+          "LinkedIn",
+          "X",
+          "YouTube"
+        ],
+        "people": [],
+        "products": [
+          "ChatGPT",
+          "Claude",
+          "Gemini",
+          "Copilot",
+          "Codex",
+          "Make",
+          "MCP",
+          "Artifacts",
+          "Projects"
+        ],
+        "models": [
+          "Gemini"
+        ]
+      },
+      "concepts": [
+        "What is the most fun you've had on a home project for ai? there's so many fun ones"
+      ],
+      "summary": [
+        "Let's imagine you're interviewing for a product job in January of 2027"
+      ],
+      "transcript_chars": 24745,
+      "folder": "2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad"
+    },
     {
       "title": "Don't be an AI meat proxy \ud83e\udd16 #ai #coding #tech",
       "video_id": "yFzWBOODNLk",

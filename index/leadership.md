@@ -1,7 +1,8 @@
 # Leadership
 
-Episodes discussing **Leadership** (360 episodes):
+Episodes discussing **Leadership** (361 episodes):
 
+- [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)](../episodes/2026-12-13-lean-is-the-discovery-of-the-year-and-its-not-just-because-of-security/transcript.md) (2026-12-13)
 - [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)
 - [If You're Scared AI Will End Humanity, Watch This](../episodes/2026-12-04-if-youre-scared-ai-will-end-humanity-watch-this/transcript.md) (2026-12-04)

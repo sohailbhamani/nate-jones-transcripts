@@ -1,7 +1,8 @@
 # Gemini
 
-Episodes discussing **Gemini** (177 episodes):
+Episodes discussing **Gemini** (178 episodes):
 
+- [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)](../episodes/2026-12-08-7-ai-predictions-for-2027-and-why-you-can-stop-chasing-every-release/transcript.md) (2026-12-08)
 - [Why Gemini 4 feels better than ChatGPT 6.2 #gemini #openai](../episodes/2026-11-26-why-gemini-4-feels-better-than-chatgpt-62-gemini-openai/transcript.md) (2026-11-26)
 - [GPT-6.2 Astra got brutal reviews. Gemini 4 Neon got raves. Here's why both are right.](../episodes/2026-11-23-gpt-62-astra-got-brutal-reviews-gemini-4-neon-got-raves-heres-why-both-are-right/transcript.md) (2026-11-23)

@@ -1,7 +1,8 @@
 # Google
 
-Episodes discussing **Google** (319 episodes):
+Episodes discussing **Google** (320 episodes):
 
+- [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)](../episodes/2026-12-08-7-ai-predictions-for-2027-and-why-you-can-stop-chasing-every-release/transcript.md) (2026-12-08)
 - [If You're Scared AI Will End Humanity, Watch This](../episodes/2026-12-04-if-youre-scared-ai-will-end-humanity-watch-this/transcript.md) (2026-12-04)
 - [Why we need to rebuild the internet #tech #quantum #innovation](../episodes/2026-12-03-why-we-need-to-rebuild-the-internet-tech-quantum-innovation/transcript.md) (2026-12-03)
