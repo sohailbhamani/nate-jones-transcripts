@@ -1,7 +1,8 @@
 # Ai News
 
-Episodes discussing **Ai News** (448 episodes):
+Episodes discussing **Ai News** (449 episodes):
 
+- [AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.](../episodes/2026-12-16-ai-keeps-getting-better-at-hacking-amazon-may-have-found-a-fix/transcript.md) (2026-12-16)
 - [Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)](../episodes/2026-12-13-lean-is-the-discovery-of-the-year-and-its-not-just-because-of-security/transcript.md) (2026-12-13)
 - [7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)](../episodes/2026-12-08-7-ai-predictions-for-2027-and-why-you-can-stop-chasing-every-release/transcript.md) (2026-12-08)
 - [How to hack the world (theoretically) #cybersecurity #math #computerscience](../episodes/2026-12-05-how-to-hack-the-world-theoretically-cybersecurity-math-computerscience/transcript.md) (2026-12-05)

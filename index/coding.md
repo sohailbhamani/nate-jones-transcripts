@@ -1,7 +1,8 @@
 # Coding
 
-Episodes discussing **Coding** (541 episodes):
+Episodes discussing **Coding** (542 episodes):
 
+- [AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.](../episodes/2026-12-16-ai-keeps-getting-better-at-hacking-amazon-may-have-found-a-fix/transcript.md) (2026-12-16)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [Don't be an AI meat proxy 🤖 #ai #coding #tech](../episodes/2026-12-14-dont-be-an-ai-meat-proxy-ai-coding-tech/transcript.md) (2026-12-14)
 - [Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)](../episodes/2026-12-13-lean-is-the-discovery-of-the-year-and-its-not-just-because-of-security/transcript.md) (2026-12-13)

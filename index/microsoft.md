@@ -1,7 +1,8 @@
 # Microsoft
 
-Episodes discussing **Microsoft** (176 episodes):
+Episodes discussing **Microsoft** (177 episodes):
 
+- [AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.](../episodes/2026-12-16-ai-keeps-getting-better-at-hacking-amazon-may-have-found-a-fix/transcript.md) (2026-12-16)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)
 - [The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.](../episodes/2026-12-02-the-app-era-is-ending-even-salesforce-says-you-might-never-need-to-log-in-again/transcript.md) (2026-12-02)

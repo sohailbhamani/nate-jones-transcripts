@@ -1,10 +1,79 @@
 {
-  "total_videos": 919,
+  "total_videos": 920,
   "date_range": {
-    "newest": "2026-12-15",
+    "newest": "2026-12-16",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.",
+      "video_id": "YJRg0mnzS8k",
+      "youtube_url": "https://www.youtube.com/watch?v=YJRg0mnzS8k",
+      "publish_date": "2026-12-16",
+      "duration": "15:29",
+      "duration_seconds": 929,
+      "view_count": 3655,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "AI hacking reached 81 US government servers in under 13 hours, and Reuters says the same wave reached NASA. Here's what the second wave of AI cyber attacks means for software you depend on but don't control, and why formal verification may get us to a more secure internet anyway.\n\nThe full article, with the five-step defense plan and five questions for your software provider:\nhttps://natesnewsletter.substack.com/p/ai-hacking-second-wave?utm_source=youtube&utm_medium=video&utm_campaign=ai-hacking-second-wave-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=ai-hacking-second-wave-launch&utm_content=description\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb Newsletter: https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=ai-hacking-second-wave-launch&utm_content=description\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nVideos I mention:\nBlack October and the PHP bug: https://www.youtube.com/watch?v=qDYe2eTl_D4\nPatching the world all at once: https://www.youtube.com/watch?v=fFeyE4nINqs\nLean is the discovery of the year: https://www.youtube.com/watch?v=AXOGHQcxBY0\n\nWhat's really happening with AI hacking now that the second wave is here?\n\nThe common story is that a fix ends the attack, but the real question is whether the fix reached every machine before the attackers did.\n\nIn this video, I share the inside scoop on the second wave of AI hacking and how defenders are responding:\n- Why a better AI model changed the risk of unchanged software\n- How attackers reached government servers about a day after Microsoft's fix\n- What Sam Altman's passport and a melted freezer fan have in common\n- Where formal verification at AWS and Microsoft points toward provably secure software\n\nExpect a rough few months for anyone depending on software they don't control, while the tools to make that software provably secure are just beginning to arrive.\n\nChapters:\n00:00 Five hacks and the software you don't control\n01:08 What Adam Kues found on the second pass\n02:30 81 servers in under 13 hours\n03:55 Why a fix doesn't end the attack\n05:10 Sam Altman's passport and six immigration systems\n06:08 The melted fan in a Swedish grocery store\n07:20 Principal Financial and the cost of losing access\n08:26 How a bank cut response time from four hours to five minutes\n09:17 How OpenAI and Fifth Third handle fixes\n10:45 What AWS proved about permissions\n12:19 Microsoft, Lean and the limits of a proof\n14:04 The case for zero-bug software\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n",
+      "yt_tags": [
+        "nate b jones",
+        "nate jones",
+        "artificial intelligence",
+        "AI",
+        "AI news",
+        "AI tools",
+        "machine learning",
+        "generative AI",
+        "ChatGPT",
+        "Claude",
+        "AI prompts",
+        "AI strategy",
+        "tech news",
+        "AI hacking",
+        "AI cybersecurity",
+        "formal verification",
+        "Microsoft vulnerability",
+        "NASA hack",
+        "OpenAI",
+        "AWS",
+        "cyber defense AI agents",
+        "Lean proof assistant"
+      ],
+      "content_type": "News Roundup",
+      "primary_topic": "AI Tools",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Google",
+          "Microsoft",
+          "Amazon",
+          "AWS"
+        ],
+        "people": [
+          "Sam Altman"
+        ],
+        "products": [
+          "Codex",
+          "Make"
+        ],
+        "models": [
+          "SAM"
+        ]
+      },
+      "concepts": [],
+      "summary": [
+        "Hackers using AI got into 81 US government servers in under 13 hours"
+      ],
+      "transcript_chars": 16140,
+      "folder": "2026-12-16-ai-keeps-getting-better-at-hacking-amazon-may-have-found-a-fix"
+    },
     {
       "title": "Why The AI Your Company Gave You Feels So Bad.",
       "video_id": "oFqTwZolwws",
