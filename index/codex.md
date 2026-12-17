@@ -1,7 +1,8 @@
 # Codex
 
-Episodes discussing **Codex** (74 episodes):
+Episodes discussing **Codex** (75 episodes):
 
+- [What my family was hiding… discovered by AI (GPT Astra 6.3)  🔎 #ai #history #familytree](../episodes/2026-12-17-what-my-family-was-hiding-discovered-by-ai-gpt-astra-63-ai-history-familytree/transcript.md) (2026-12-17)
 - [AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.](../episodes/2026-12-16-ai-keeps-getting-better-at-hacking-amazon-may-have-found-a-fix/transcript.md) (2026-12-16)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?](../episodes/2026-12-10-your-boss-wants-an-ai-swarm-because-anthropic-used-16-agents-to-build-a-compiler/transcript.md) (2026-12-10)

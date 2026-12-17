@@ -1,7 +1,8 @@
 # Coding
 
-Episodes discussing **Coding** (542 episodes):
+Episodes discussing **Coding** (543 episodes):
 
+- [What my family was hiding… discovered by AI (GPT Astra 6.3)  🔎 #ai #history #familytree](../episodes/2026-12-17-what-my-family-was-hiding-discovered-by-ai-gpt-astra-63-ai-history-familytree/transcript.md) (2026-12-17)
 - [AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.](../episodes/2026-12-16-ai-keeps-getting-better-at-hacking-amazon-may-have-found-a-fix/transcript.md) (2026-12-16)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [Don't be an AI meat proxy 🤖 #ai #coding #tech](../episodes/2026-12-14-dont-be-an-ai-meat-proxy-ai-coding-tech/transcript.md) (2026-12-14)

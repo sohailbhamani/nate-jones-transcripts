@@ -1,7 +1,8 @@
 # Tutorial
 
-Episodes discussing **Tutorial** (295 episodes):
+Episodes discussing **Tutorial** (296 episodes):
 
+- [What my family was hiding… discovered by AI (GPT Astra 6.3)  🔎 #ai #history #familytree](../episodes/2026-12-17-what-my-family-was-hiding-discovered-by-ai-gpt-astra-63-ai-history-familytree/transcript.md) (2026-12-17)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [Don't be an AI meat proxy 🤖 #ai #coding #tech](../episodes/2026-12-14-dont-be-an-ai-meat-proxy-ai-coding-tech/transcript.md) (2026-12-14)
 - [How to survive the AI career evolution #careertips #ai](../episodes/2026-12-09-how-to-survive-the-ai-career-evolution-careertips-ai/transcript.md) (2026-12-09)

@@ -1,10 +1,50 @@
 {
-  "total_videos": 920,
+  "total_videos": 921,
   "date_range": {
-    "newest": "2026-12-16",
+    "newest": "2026-12-17",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "What my family was hiding\u2026 discovered by AI (GPT Astra 6.3)  \ud83d\udd0e #ai #history #familytree",
+      "video_id": "OY7OxYSk520",
+      "youtube_url": "https://www.youtube.com/watch?v=OY7OxYSk520",
+      "publish_date": "2026-12-17",
+      "duration": "1:22",
+      "duration_seconds": 82,
+      "view_count": 9685,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Using Astra 6.3 in persistent mode to search your family tree can reveal secrets you never expected to find.\n\nI ran an AI research session for 15 hours to organize my genealogy data. This process uncovered a previously unknown ancestor and a bizarre historical incident involving a pig case. It is a practical look at how long-running AI agents handle complex records and document discovery.\n\nIf you want to use persistent mode for your own family tree research, you need to understand how these models maintain context over long sessions. We look at the trade-offs between automated data gathering and human verification when building your family tree records.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you have used persistent agents for personal research projects.\n\nMy Links \ud83d\udd17\nNewsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "family tree",
+        "persistent mode",
+        "AI research",
+        "genealogy data",
+        "ai",
+        "gpt 6.3 astra"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers"
+      ],
+      "entities": {
+        "companies": [],
+        "people": [],
+        "products": [
+          "Codex",
+          "Make"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# What my family was hiding\u2026 discovered by AI (GPT Astra 6"
+      ],
+      "transcript_chars": 1443,
+      "folder": "2026-12-17-what-my-family-was-hiding-discovered-by-ai-gpt-astra-63-ai-history-familytree"
+    },
     {
       "title": "AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.",
       "video_id": "YJRg0mnzS8k",

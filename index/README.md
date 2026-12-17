@@ -1,14 +1,14 @@
 # Nate B Jones Podcast Index
 
-Index of 920 episodes across 121 topics.
+Index of 921 episodes across 121 topics.
 
 ## Topics
 
 - [Frameworks](frameworks.md) (702 episodes)
-- [Make](make.md) (634 episodes)
+- [Make](make.md) (635 episodes)
 - [Ai Tools](ai-tools.md) (634 episodes)
-- [Ai Strategy](ai-strategy.md) (604 episodes)
-- [Coding](coding.md) (542 episodes)
+- [Ai Strategy](ai-strategy.md) (605 episodes)
+- [Coding](coding.md) (543 episodes)
 - [Product Management](product-management.md) (512 episodes)
 - [Ai News](ai-news.md) (449 episodes)
 - [Anthropic](anthropic.md) (431 episodes)
@@ -20,7 +20,7 @@ Index of 920 episodes across 121 topics.
 - [Leadership](leadership.md) (362 episodes)
 - [Tutorials](tutorials.md) (351 episodes)
 - [Google](google.md) (321 episodes)
-- [Tutorial](tutorial.md) (295 episodes)
+- [Tutorial](tutorial.md) (296 episodes)
 - [Prompting](prompting.md) (257 episodes)
 - [Framework](framework.md) (237 episodes)
 - [Gemini](gemini.md) (178 episodes)
@@ -44,7 +44,7 @@ Index of 920 episodes across 121 topics.
 - [Apple](apple.md) (95 episodes)
 - [Opus](opus.md) (88 episodes)
 - [Artifacts](artifacts.md) (76 episodes)
-- [Codex](codex.md) (74 episodes)
+- [Codex](codex.md) (75 episodes)
 - [Youtube](youtube.md) (71 episodes)
 - [Salesforce](salesforce.md) (67 episodes)
 - [Perplexity](perplexity.md) (52 episodes)
@@ -113,8 +113,8 @@ Index of 920 episodes across 121 topics.
 - [Stable Diffusion](stable-diffusion.md) (2 episodes)
 - [Chroma](chroma.md) (2 episodes)
 - [Alfred](alfred.md) (2 episodes)
-- [Claude Cowork](claude-cowork.md) (2 episodes)
 - [Cowork](cowork.md) (2 episodes)
+- [Claude Cowork](claude-cowork.md) (2 episodes)
 - [Browser Company](browser-company.md) (2 episodes)
 - [Ollama](ollama.md) (2 episodes)
 - [Palantir](palantir.md) (1 episodes)
