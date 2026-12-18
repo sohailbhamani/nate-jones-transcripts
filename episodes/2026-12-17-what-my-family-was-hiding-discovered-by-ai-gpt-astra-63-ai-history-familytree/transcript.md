@@ -31,6 +31,7 @@ yt_tags:
   - "gpt 6.3 astra"
 
 
+
 # AI-enriched metadata
 content_type: "Tutorial"
 primary_topic: "AI Strategy"
