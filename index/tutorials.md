@@ -1,7 +1,8 @@
 # Tutorials
 
-Episodes discussing **Tutorials** (351 episodes):
+Episodes discussing **Tutorials** (352 episodes):
 
+- [You Can Show GPT-6.3 Astra What You Want Instead Of Typing It](../episodes/2026-12-18-you-can-show-gpt-63-astra-what-you-want-instead-of-typing-it/transcript.md) (2026-12-18)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)](../episodes/2026-12-13-lean-is-the-discovery-of-the-year-and-its-not-just-because-of-security/transcript.md) (2026-12-13)
 - [How to survive the AI career evolution #careertips #ai](../episodes/2026-12-09-how-to-survive-the-ai-career-evolution-careertips-ai/transcript.md) (2026-12-09)

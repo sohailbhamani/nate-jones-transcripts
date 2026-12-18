@@ -1,10 +1,74 @@
 {
-  "total_videos": 921,
+  "total_videos": 922,
   "date_range": {
-    "newest": "2026-12-17",
+    "newest": "2026-12-18",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "You Can Show GPT-6.3 Astra What You Want Instead Of Typing It",
+      "video_id": "twty0G3RHGc",
+      "youtube_url": "https://www.youtube.com/watch?v=twty0G3RHGc",
+      "publish_date": "2026-12-18",
+      "duration": "13:27",
+      "duration_seconds": 807,
+      "view_count": 22448,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "GPT-6.3 Astra review: how OpenAI's new model in Codex lets you prompt with video, sound and your whole body, when Persistent mode is worth it, and what it costs next to Claude Fable 5.2.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/gpt-6-3-astra-review?utm_source=youtube&utm_medium=video&utm_campaign=gpt-6-3-astra-review-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=gpt-6-3-astra-review-launch&utm_content=description\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb Newsletter: https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=gpt-6-3-astra-review-launch&utm_content=description\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nWhat's really happening when a streamer gets down on the floor, does a roll on his webcam and hands the video to Codex?\n\nThe common story is that GPT-6.3 writes better code, but the real question is how much more you can take on when you can show AI what you mean.\n\nIn this video, I share the inside scoop on how I've been prompting GPT-6.3 Astra:\n- Why showing AI a video beats describing smooth bread dough\n- How the principal engineer prompt gets me 10x faster code\n- Where Persistent mode earns a long run in Codex\n- What a supercut of Gong calls could bring to a bug bash\n\n6.3 rewards ambitious asks at a fraction of Fable's cost, but you still have to point its initiative where you want it.\n\nChapters:\n00:00 How xQc taught a knight to roll\n00:56 Prompting with your whole body\n01:43 How smooth is smooth? A bread lesson\n03:29 The dawn of rage prompting\n04:55 GPT-6.2 and GPT-6.3, the forest and the trees\n06:15 The principal engineer prompt\n08:21 When to use Persistent mode\n09:30 Where to let Astra take the lead\n10:40 What Astra costs\n10:59 Giving the model room to work\n11:45 Turning Gong calls into a bug bash\n12:41 What's your 10x?\n\nSources:\nOpenAI's GPT-6.3 release: https://openai.com/index/introducing-gpt-6-3-astra/\nGPT-6.2 release: https://openai.com/index/introducing-gpt-6-2-astra-sol/\nArtificial Analysis: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\nGong: https://www.gong.io/\nMy earlier review: https://www.youtube.com/watch?v=y0WVOisJ6Js\nxQc clips via https://x.com/konemuted/status/2132326258734440741 and https://x.com/drahirt/status/2132340527697981519\nBread footage: KneadingDough by ArielEBarry, Wikimedia Commons. Excerpted, resized and muted under CC BY-SA 3.0.\nhttps://commons.wikimedia.org/wiki/File:KneadingDough.ogv\nhttps://creativecommons.org/licenses/by-sa/3.0/\nRecipe: https://www.kingarthurbaking.com/recipes/classic-sandwich-bread-recipe\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n",
+      "yt_tags": [
+        "nate b jones",
+        "nate jones",
+        "artificial intelligence",
+        "AI",
+        "AI news",
+        "AI tools",
+        "machine learning",
+        "generative AI",
+        "ChatGPT",
+        "Claude",
+        "AI prompts",
+        "AI strategy",
+        "tech news",
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "OpenAI Codex",
+        "Persistent mode",
+        "multimodal AI",
+        "xQc",
+        "Claude Fable 5.2",
+        "gpt 6.3 astra review",
+        "prompting with video",
+        "ai video editing",
+        "openai"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "X"
+        ],
+        "people": [],
+        "products": [
+          "Claude",
+          "Codex",
+          "Make"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "3 Astra What You Want Instead Of Typing It\nYou and I have spent years learning how to describe things to AI in words"
+      ],
+      "transcript_chars": 13690,
+      "folder": "2026-12-18-you-can-show-gpt-63-astra-what-you-want-instead-of-typing-it"
+    },
     {
       "title": "What my family was hiding\u2026 discovered by AI (GPT Astra 6.3)  \ud83d\udd0e #ai #history #familytree",
       "video_id": "OY7OxYSk520",
