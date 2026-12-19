@@ -1,20 +1,20 @@
 # Nate B Jones Podcast Index
 
-Index of 922 episodes across 121 topics.
+Index of 923 episodes across 121 topics.
 
 ## Topics
 
 - [Frameworks](frameworks.md) (703 episodes)
+- [Ai Tools](ai-tools.md) (636 episodes)
 - [Make](make.md) (636 episodes)
-- [Ai Tools](ai-tools.md) (635 episodes)
 - [Ai Strategy](ai-strategy.md) (606 episodes)
-- [Coding](coding.md) (544 episodes)
+- [Coding](coding.md) (545 episodes)
 - [Product Management](product-management.md) (512 episodes)
-- [Ai News](ai-news.md) (449 episodes)
-- [Anthropic](anthropic.md) (432 episodes)
-- [Ai Agents](ai-agents.md) (417 episodes)
+- [Ai News](ai-news.md) (450 episodes)
+- [Anthropic](anthropic.md) (433 episodes)
+- [Ai Agents](ai-agents.md) (418 episodes)
 - [Career](career.md) (406 episodes)
-- [Claude](claude.md) (401 episodes)
+- [Claude](claude.md) (402 episodes)
 - [Openai](openai.md) (386 episodes)
 - [Workflows](workflows.md) (369 episodes)
 - [Leadership](leadership.md) (362 episodes)
@@ -23,9 +23,9 @@ Index of 922 episodes across 121 topics.
 - [Tutorial](tutorial.md) (297 episodes)
 - [Prompting](prompting.md) (258 episodes)
 - [Framework](framework.md) (237 episodes)
+- [Microsoft](microsoft.md) (178 episodes)
 - [Gemini](gemini.md) (178 episodes)
 - [News Roundup](news-roundup.md) (177 episodes)
-- [Microsoft](microsoft.md) (177 episodes)
 - [Deep Dive](deep-dive.md) (161 episodes)
 - [Meta](meta.md) (156 episodes)
 - [X](x.md) (151 episodes)
@@ -52,7 +52,7 @@ Index of 922 episodes across 121 topics.
 - [Aws](aws.md) (47 episodes)
 - [Stripe](stripe.md) (44 episodes)
 - [Lovable](lovable.md) (44 episodes)
-- [Opinion](opinion.md) (42 episodes)
+- [Opinion](opinion.md) (43 episodes)
 - [Linkedin](linkedin.md) (42 episodes)
 - [Notion](notion.md) (36 episodes)
 - [Computer Use](computer-use.md) (36 episodes)
@@ -119,8 +119,8 @@ Index of 922 episodes across 121 topics.
 - [Ollama](ollama.md) (2 episodes)
 - [Palantir](palantir.md) (1 episodes)
 - [Anthropic Api](anthropic-api.md) (1 episodes)
-- [Fiverr](fiverr.md) (1 episodes)
 - [Duolingo](duolingo.md) (1 episodes)
+- [Fiverr](fiverr.md) (1 episodes)
 - [Qualcomm](qualcomm.md) (1 episodes)
 - [Raycast](raycast.md) (1 episodes)
 - [Pinecone](pinecone.md) (1 episodes)

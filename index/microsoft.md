@@ -1,7 +1,8 @@
 # Microsoft
 
-Episodes discussing **Microsoft** (177 episodes):
+Episodes discussing **Microsoft** (178 episodes):
 
+- [Is this the start of a new biological era? #ai #science #future](../episodes/2026-12-19-is-this-the-start-of-a-new-biological-era-ai-science-future/transcript.md) (2026-12-19)
 - [AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.](../episodes/2026-12-16-ai-keeps-getting-better-at-hacking-amazon-may-have-found-a-fix/transcript.md) (2026-12-16)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)

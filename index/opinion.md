@@ -1,7 +1,8 @@
 # Opinion
 
-Episodes discussing **Opinion** (42 episodes):
+Episodes discussing **Opinion** (43 episodes):
 
+- [Is this the start of a new biological era? #ai #science #future](../episodes/2026-12-19-is-this-the-start-of-a-new-biological-era-ai-science-future/transcript.md) (2026-12-19)
 - [Get Paid up to $8k/Month by OpenAI to help small businesses #ai #business #sidehustle](../episodes/2026-12-07-get-paid-up-to-8kmonth-by-openai-to-help-small-businesses-ai-business-sidehustle/transcript.md) (2026-12-07)
 - [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)
 - [The One Move AI Can't Teach You 🧠 #creativity #ai #shorts](../episodes/2026-11-30-the-one-move-ai-cant-teach-you-creativity-ai-shorts/transcript.md) (2026-11-30)

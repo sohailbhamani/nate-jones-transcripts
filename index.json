@@ -1,10 +1,56 @@
 {
-  "total_videos": 922,
+  "total_videos": 923,
   "date_range": {
-    "newest": "2026-12-18",
+    "newest": "2026-12-19",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Is this the start of a new biological era? #ai #science #future",
+      "video_id": "PWNE6PEYvow",
+      "youtube_url": "https://www.youtube.com/watch?v=PWNE6PEYvow",
+      "publish_date": "2026-12-19",
+      "duration": "2:29",
+      "duration_seconds": 149,
+      "view_count": 7800,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Anthropic Claude has identified hundreds of circular DNA molecules, marking a major biological discovery that challenges our understanding of life. This video breaks down how AI research is uncovering these structures and what they mean for the future of science.\n\nResearchers are using advanced computational models to scan for patterns that were previously invisible to human scientists. By applying automated genomic analysis to massive datasets, the AI has revealed a new class of living things that exist in shapes we are only beginning to categorize. The scale of this finding suggests that our traditional maps of the microbial world are far from complete.\n\nThis is a look at how machine learning is shifting from a tool for efficiency into a partner for fundamental scientific exploration. We examine the implications of these findings and why this specific type of circular DNA might be more common in nature than anyone expected.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you believe AI will become the primary driver of future scientific breakthroughs.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "circular DNA",
+        "biological discovery",
+        "AI research",
+        "genomic analysis",
+        "Claude",
+        "anthropic ai",
+        "ai healthcare future",
+        "anthropic",
+        "artificial intelligence",
+        "nate b jones",
+        "nate b jones ai"
+      ],
+      "content_type": "Opinion",
+      "primary_topic": "AI Tools",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers"
+      ],
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "products": [
+          "Claude"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "#ai #science #future\nAI is speed running a Michael Crichton novel right now, and I don't always love it"
+      ],
+      "transcript_chars": 2112,
+      "folder": "2026-12-19-is-this-the-start-of-a-new-biological-era-ai-science-future"
+    },
     {
       "title": "You Can Show GPT-6.3 Astra What You Want Instead Of Typing It",
       "video_id": "twty0G3RHGc",
