@@ -35,6 +35,7 @@ yt_tags:
   - "nate b jones ai"
 
 
+
 # AI-enriched metadata
 content_type: "Opinion"
 primary_topic: "AI Tools"
