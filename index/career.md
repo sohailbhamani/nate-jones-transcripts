@@ -1,7 +1,8 @@
 # Career
 
-Episodes discussing **Career** (406 episodes):
+Episodes discussing **Career** (407 episodes):
 
+- [Your AI Agents Should Keep What They Learn When You Swap The Model](../episodes/2026-12-20-your-ai-agents-should-keep-what-they-learn-when-you-swap-the-model/transcript.md) (2026-12-20)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)](../episodes/2026-12-13-lean-is-the-discovery-of-the-year-and-its-not-just-because-of-security/transcript.md) (2026-12-13)
 - [Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?](../episodes/2026-12-10-your-boss-wants-an-ai-swarm-because-anthropic-used-16-agents-to-build-a-compiler/transcript.md) (2026-12-10)

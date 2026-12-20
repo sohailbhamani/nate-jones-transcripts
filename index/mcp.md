@@ -1,7 +1,8 @@
 # Mcp
 
-Episodes discussing **Mcp** (97 episodes):
+Episodes discussing **Mcp** (98 episodes):
 
+- [Your AI Agents Should Keep What They Learn When You Swap The Model](../episodes/2026-12-20-your-ai-agents-should-keep-what-they-learn-when-you-swap-the-model/transcript.md) (2026-12-20)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.](../episodes/2026-12-02-the-app-era-is-ending-even-salesforce-says-you-might-never-need-to-log-in-again/transcript.md) (2026-12-02)
 - [Is the AI Boom Over? Let's Talk About It.](../episodes/2026-11-08-is-the-ai-boom-over-lets-talk-about-it/transcript.md) (2026-11-08)

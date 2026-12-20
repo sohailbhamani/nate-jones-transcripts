@@ -1,7 +1,8 @@
 # Claude
 
-Episodes discussing **Claude** (402 episodes):
+Episodes discussing **Claude** (403 episodes):
 
+- [Your AI Agents Should Keep What They Learn When You Swap The Model](../episodes/2026-12-20-your-ai-agents-should-keep-what-they-learn-when-you-swap-the-model/transcript.md) (2026-12-20)
 - [Is this the start of a new biological era? #ai #science #future](../episodes/2026-12-19-is-this-the-start-of-a-new-biological-era-ai-science-future/transcript.md) (2026-12-19)
 - [You Can Show GPT-6.3 Astra What You Want Instead Of Typing It](../episodes/2026-12-18-you-can-show-gpt-63-astra-what-you-want-instead-of-typing-it/transcript.md) (2026-12-18)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)

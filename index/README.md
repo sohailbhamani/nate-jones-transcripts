@@ -1,23 +1,23 @@
 # Nate B Jones Podcast Index
 
-Index of 923 episodes across 121 topics.
+Index of 924 episodes across 121 topics.
 
 ## Topics
 
-- [Frameworks](frameworks.md) (703 episodes)
-- [Make](make.md) (636 episodes)
-- [Ai Tools](ai-tools.md) (636 episodes)
-- [Ai Strategy](ai-strategy.md) (606 episodes)
-- [Coding](coding.md) (545 episodes)
-- [Product Management](product-management.md) (512 episodes)
+- [Frameworks](frameworks.md) (704 episodes)
+- [Ai Tools](ai-tools.md) (637 episodes)
+- [Make](make.md) (637 episodes)
+- [Ai Strategy](ai-strategy.md) (607 episodes)
+- [Coding](coding.md) (546 episodes)
+- [Product Management](product-management.md) (513 episodes)
 - [Ai News](ai-news.md) (450 episodes)
-- [Anthropic](anthropic.md) (433 episodes)
-- [Ai Agents](ai-agents.md) (418 episodes)
-- [Career](career.md) (406 episodes)
-- [Claude](claude.md) (402 episodes)
-- [Openai](openai.md) (386 episodes)
+- [Anthropic](anthropic.md) (434 episodes)
+- [Ai Agents](ai-agents.md) (419 episodes)
+- [Career](career.md) (407 episodes)
+- [Claude](claude.md) (403 episodes)
+- [Openai](openai.md) (387 episodes)
 - [Workflows](workflows.md) (369 episodes)
-- [Leadership](leadership.md) (362 episodes)
+- [Leadership](leadership.md) (363 episodes)
 - [Tutorials](tutorials.md) (352 episodes)
 - [Google](google.md) (321 episodes)
 - [Tutorial](tutorial.md) (297 episodes)
@@ -26,7 +26,7 @@ Index of 923 episodes across 121 topics.
 - [Microsoft](microsoft.md) (178 episodes)
 - [Gemini](gemini.md) (178 episodes)
 - [News Roundup](news-roundup.md) (177 episodes)
-- [Deep Dive](deep-dive.md) (161 episodes)
+- [Deep Dive](deep-dive.md) (162 episodes)
 - [Meta](meta.md) (156 episodes)
 - [X](x.md) (151 episodes)
 - [Startups](startups.md) (143 episodes)
@@ -39,7 +39,7 @@ Index of 923 episodes across 121 topics.
 - [Box](box.md) (115 episodes)
 - [Deep Dives](deep-dives.md) (102 episodes)
 - [Github](github.md) (101 episodes)
-- [Mcp](mcp.md) (97 episodes)
+- [Mcp](mcp.md) (98 episodes)
 - [Nvidia](nvidia.md) (96 episodes)
 - [Apple](apple.md) (95 episodes)
 - [Opus](opus.md) (88 episodes)
@@ -117,6 +117,7 @@ Index of 923 episodes across 121 topics.
 - [Claude Cowork](claude-cowork.md) (2 episodes)
 - [Browser Company](browser-company.md) (2 episodes)
 - [Ollama](ollama.md) (2 episodes)
+- [Mongodb](mongodb.md) (2 episodes)
 - [Palantir](palantir.md) (1 episodes)
 - [Anthropic Api](anthropic-api.md) (1 episodes)
 - [Fiverr](fiverr.md) (1 episodes)
@@ -124,7 +125,6 @@ Index of 923 episodes across 121 topics.
 - [Qualcomm](qualcomm.md) (1 episodes)
 - [Raycast](raycast.md) (1 episodes)
 - [Pinecone](pinecone.md) (1 episodes)
-- [Mongodb](mongodb.md) (1 episodes)
 
 ## Search
 
