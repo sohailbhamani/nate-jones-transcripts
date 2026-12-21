@@ -1,10 +1,52 @@
 {
-  "total_videos": 924,
+  "total_videos": 925,
   "date_range": {
-    "newest": "2026-12-20",
+    "newest": "2026-12-21",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Can ChatGPT see your lies? #chatgpt #artificialintelligence #future",
+      "video_id": "-MOTA_-Fwe0",
+      "youtube_url": "https://www.youtube.com/watch?v=-MOTA_-Fwe0",
+      "publish_date": "2026-12-21",
+      "duration": "2:48",
+      "duration_seconds": 168,
+      "view_count": 48,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Can ChatGPT Astra really act as a lie detector? We examine the risks of relying on AI to interpret human emotional cues.\n\nPeople are now using ChatGPT Astra to analyze voice patterns, gaze tracking, and facial expressions to catch deception. While the tech is impressive, this video questions whether these tools can actually achieve 100% accuracy in real-world scenarios. We break down the limitations of using an AI lie detector and why human intuition still matters when evaluating someone's truthfulness.\n\nUnderstanding how these emotional cues are processed helps you see through the hype surrounding automated surveillance. We look at the technical gaps in current gaze analysis and voice stress detection that often lead to false positives. Relying on machine analysis for human behavior remains a gamble, and knowing the failure points of this software is essential for anyone interested in AI ethics.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you would trust an AI to judge your honesty in a high-stakes conversation.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "ChatGPT Astra",
+        "lie detector",
+        "emotional cues",
+        "gaze analysis",
+        "openai",
+        "chatgpt",
+        "ai"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "AI Tools",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives"
+      ],
+      "entities": {
+        "companies": [],
+        "people": [],
+        "products": [
+          "ChatGPT",
+          "Claude"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "#chatgpt #artificialintelligence #future\nSo I didn't expect to be saying this, but people are using ChatGPT Astra as a lie detector"
+      ],
+      "transcript_chars": 2872,
+      "folder": "2026-12-21-can-chatgpt-see-your-lies-chatgpt-artificialintelligence-future"
+    },
     {
       "title": "Your AI Agents Should Keep What They Learn When You Swap The Model",
       "video_id": "yRsUZweHg8c",
