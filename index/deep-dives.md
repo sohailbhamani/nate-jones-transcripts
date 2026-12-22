@@ -1,7 +1,8 @@
 # Deep Dives
 
-Episodes discussing **Deep Dives** (102 episodes):
+Episodes discussing **Deep Dives** (103 episodes):
 
+- [SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else](../episodes/2026-12-22-saas-isnt-dead-claude-code-and-codex-still-left-10-billion-a-year-for-everybody/transcript.md) (2026-12-22)
 - [You Can Show GPT-6.3 Astra What You Want Instead Of Typing It](../episodes/2026-12-18-you-can-show-gpt-63-astra-what-you-want-instead-of-typing-it/transcript.md) (2026-12-18)
 - [How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.](../episodes/2026-12-01-how-to-survive-the-next-year-of-ai-at-work-10-changes-im-seeing-inside-companies/transcript.md) (2026-12-01)
 - [GPT-6.2 Astra got brutal reviews. Gemini 4 Neon got raves. Here's why both are right.](../episodes/2026-11-23-gpt-62-astra-got-brutal-reviews-gemini-4-neon-got-raves-heres-why-both-are-right/transcript.md) (2026-11-23)

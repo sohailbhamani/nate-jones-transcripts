@@ -1,7 +1,8 @@
 # Frameworks
 
-Episodes discussing **Frameworks** (705 episodes):
+Episodes discussing **Frameworks** (706 episodes):
 
+- [SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else](../episodes/2026-12-22-saas-isnt-dead-claude-code-and-codex-still-left-10-billion-a-year-for-everybody/transcript.md) (2026-12-22)
 - [Can ChatGPT see your lies? #chatgpt #artificialintelligence #future](../episodes/2026-12-21-can-chatgpt-see-your-lies-chatgpt-artificialintelligence-future/transcript.md) (2026-12-21)
 - [Your AI Agents Should Keep What They Learn When You Swap The Model](../episodes/2026-12-20-your-ai-agents-should-keep-what-they-learn-when-you-swap-the-model/transcript.md) (2026-12-20)
 - [You Can Show GPT-6.3 Astra What You Want Instead Of Typing It](../episodes/2026-12-18-you-can-show-gpt-63-astra-what-you-want-instead-of-typing-it/transcript.md) (2026-12-18)

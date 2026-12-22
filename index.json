@@ -1,10 +1,79 @@
 {
-  "total_videos": 925,
+  "total_videos": 926,
   "date_range": {
-    "newest": "2026-12-21",
+    "newest": "2026-12-22",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else",
+      "video_id": "70YpX7Tc2Hk",
+      "youtube_url": "https://www.youtube.com/watch?v=70YpX7Tc2Hk",
+      "publish_date": "2026-12-22",
+      "duration": "18:44",
+      "duration_seconds": 1124,
+      "view_count": 21275,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Is SaaS dead now that Claude Code and Codex lead AI coding? Companies still spend about $10 billion a year on the AI coding tools that aren't those two, and I'd still start a software company in 2027.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/is-saas-dead?utm_source=youtube&utm_medium=video&utm_campaign=is-saas-dead-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=is-saas-dead-launch&utm_content=description\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb Newsletter: https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=is-saas-dead-launch&utm_content=description\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nThe SaaS market is shifting as businesses spend billions on AI tools beyond the major players. Here is where the real growth is.\n\nWhile Claude Code and Codex dominate the headlines, the broader SaaS market is expanding in unexpected directions. Data from the SaaS Spend Index 2026 reveals that companies are pouring capital into specialized software, with spending on operations and supply chain tools jumping by 74 percent. This shift highlights a massive opportunity for developers and investors who look past the current AI giants.\n\nMarket share for smaller, niche tools has nearly tripled in the last year. I break down how this enterprise spending is being reallocated and what it means for your own software strategy. Understanding these spending trends is essential for anyone building or selling business technology today.\n\nIn this video, I share the inside scoop on where I'd build a software company in 2027:\n- Why a better coding model can make your review queue worse\n- How 200 customers at $200 a month can work for two people\n- What an agency's scheduled post reveals about the guarantees buyers need\n- Where to invest when your best customer starts building their own\n\nThe SaaS business that coasts on rent for ten years is in trouble, and the problems AI makes harder are where I'd go looking to build.\n\nReferenced video:\nLean Is The Discovery Of The Year (And It's Not Just Because Of Security)\nhttps://www.youtube.com/watch?v=AXOGHQcxBY0\n\nSources:\nMenlo Ventures: https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/\nMack Grenfell: https://mackgrenfell.com/writing/saas-growth-2026\nStripe Economics: https://stripeeconomics.com/p/introducing-the-stripe-ai-index\nCodeRabbit: https://www.coderabbit.ai/blog/coderabbit-100-million-arr\nCledara: https://data.cledara.com/spend-trends\nDuarte Carmo: https://duarteocarmo.com/blog/now-is-the-worst-time-to-go-numb\n\nChapters:\n\n00:00 Why I'd still build a software company\n01:01 Two ways to measure the SaaS slowdown\n01:51 Find the problems AI creates when it works\n04:27 Revisit the software you couldn't afford to build\n05:57 When a good business won't attract venture capital\n06:45 What a truck on the loading dock tells you\n08:37 Find the guarantee missing from the demo\n11:56 Where I'd invest the next dollar in an existing product\n14:06 What will your best customer want to own\n16:07 The part of SaaS I think is dead\n17:24 What have people stopped asking for\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think niche tools will continue to outperform the major platforms.\n",
+      "yt_tags": [
+        "SaaS market",
+        "AI tools",
+        "SaaS Spend Index",
+        "enterprise spending",
+        "nate b jones",
+        "nate jones",
+        "artificial intelligence",
+        "AI",
+        "AI news",
+        "machine learning",
+        "generative AI",
+        "ChatGPT",
+        "Claude",
+        "AI prompts",
+        "AI strategy",
+        "tech news",
+        "is saas dead",
+        "saas",
+        "claude code",
+        "codex",
+        "ai coding tools",
+        "anthropic",
+        "future of saas",
+        "software startup 2027",
+        "bootstrapped saas"
+      ],
+      "content_type": "News Roundup",
+      "primary_topic": "AI Tools",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers",
+        "Founders"
+      ],
+      "entities": {
+        "companies": [
+          "Anthropic",
+          "Stripe",
+          "X",
+          "YouTube"
+        ],
+        "people": [],
+        "products": [
+          "Claude",
+          "Claude Code",
+          "Codex",
+          "Make"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else\nIf you're worried that SaaS is dead, I have an odd piece of good news for you"
+      ],
+      "transcript_chars": 18662,
+      "folder": "2026-12-22-saas-isnt-dead-claude-code-and-codex-still-left-10-billion-a-year-for-everybody"
+    },
     {
       "title": "Can ChatGPT see your lies? #chatgpt #artificialintelligence #future",
       "video_id": "-MOTA_-Fwe0",
