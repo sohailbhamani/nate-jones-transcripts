@@ -1,10 +1,55 @@
 {
-  "total_videos": 926,
+  "total_videos": 927,
   "date_range": {
-    "newest": "2026-12-22",
+    "newest": "2026-12-23",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Why you need to update to iOS 17.3.1 NOW #iphone #ios17 #tech",
+      "video_id": "6CEVQkafDY0",
+      "youtube_url": "https://www.youtube.com/watch?v=6CEVQkafDY0",
+      "publish_date": "2026-12-23",
+      "duration": "1:27",
+      "duration_seconds": 87,
+      "view_count": 15115,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Install iOS security update 27.3.1 immediately to keep your phone protected. Apple released this patch on December 22nd.\n\nThis video covers the urgent release of iOS security update 27.3.1 and why you should prioritize installing it today. Apple is keeping the specific details of these phone safety improvements quiet, but the speed of the rollout suggests a high-priority fix for a vulnerability that could impact any user.\n\nWhether you are managing personal data or enterprise assets, updating your software is the primary way to maintain mobile security. I break down exactly what we know about this release and why waiting to patch your devices is a risk you should avoid.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think Apple should be more transparent about the specific vulnerabilities fixed in these urgent releases.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "iOS security update",
+        "phone safety",
+        "mobile security",
+        "Apple update",
+        "cyber security",
+        "iphone update",
+        "apple hack",
+        "ios 27.3",
+        "ios update",
+        "iphone tips"
+      ],
+      "content_type": "News Roundup",
+      "primary_topic": "AI News",
+      "difficulty": "Intermediate",
+      "audience": [
+        "General"
+      ],
+      "entities": {
+        "companies": [
+          "Apple"
+        ],
+        "people": [],
+        "products": [
+          "Make"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "1 NOW #iphone #ios17 #tech\nApple released a security update for a reason today, the 22nd of December"
+      ],
+      "transcript_chars": 1427,
+      "folder": "2026-12-23-why-you-need-to-update-to-ios-1731-now-iphone-ios17-tech"
+    },
     {
       "title": "SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else",
       "video_id": "70YpX7Tc2Hk",

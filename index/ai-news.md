@@ -1,7 +1,8 @@
 # Ai News
 
-Episodes discussing **Ai News** (452 episodes):
+Episodes discussing **Ai News** (453 episodes):
 
+- [Why you need to update to iOS 17.3.1 NOW #iphone #ios17 #tech](../episodes/2026-12-23-why-you-need-to-update-to-ios-1731-now-iphone-ios17-tech/transcript.md) (2026-12-23)
 - [SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else](../episodes/2026-12-22-saas-isnt-dead-claude-code-and-codex-still-left-10-billion-a-year-for-everybody/transcript.md) (2026-12-22)
 - [Can ChatGPT see your lies? #chatgpt #artificialintelligence #future](../episodes/2026-12-21-can-chatgpt-see-your-lies-chatgpt-artificialintelligence-future/transcript.md) (2026-12-21)
 - [Is this the start of a new biological era? #ai #science #future](../episodes/2026-12-19-is-this-the-start-of-a-new-biological-era-ai-science-future/transcript.md) (2026-12-19)
