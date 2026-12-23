@@ -1,7 +1,8 @@
 # Coding
 
-Episodes discussing **Coding** (548 episodes):
+Episodes discussing **Coding** (549 episodes):
 
+- [3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model](../episodes/2026-12-23-3-ai-skills-for-2027-that-can-give-you-an-edge-over-someone-using-the-same-model/transcript.md) (2026-12-23)
 - [SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else](../episodes/2026-12-22-saas-isnt-dead-claude-code-and-codex-still-left-10-billion-a-year-for-everybody/transcript.md) (2026-12-22)
 - [Can ChatGPT see your lies? #chatgpt #artificialintelligence #future](../episodes/2026-12-21-can-chatgpt-see-your-lies-chatgpt-artificialintelligence-future/transcript.md) (2026-12-21)
 - [Your AI Agents Should Keep What They Learn When You Swap The Model](../episodes/2026-12-20-your-ai-agents-should-keep-what-they-learn-when-you-swap-the-model/transcript.md) (2026-12-20)

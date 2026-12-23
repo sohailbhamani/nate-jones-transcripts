@@ -1,7 +1,8 @@
 # Shopify
 
-Episodes discussing **Shopify** (31 episodes):
+Episodes discussing **Shopify** (32 episodes):
 
+- [3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model](../episodes/2026-12-23-3-ai-skills-for-2027-that-can-give-you-an-edge-over-someone-using-the-same-model/transcript.md) (2026-12-23)
 - [Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)](../episodes/2026-12-13-lean-is-the-discovery-of-the-year-and-its-not-just-because-of-security/transcript.md) (2026-12-13)
 - [The Future Of The Internet Isn't Open For Your Agent. Muse, Dots And Claude Duet Will Find Out.](../episodes/2026-10-31-the-future-of-the-internet-isnt-open-for-your-agent-muse-dots-and-claude-duet-wi/transcript.md) (2026-10-31)
 - [I Gave Meta's Muse The Most Boring Job I Had. It Found $5,350 A Year.](../episodes/2026-09-29-i-gave-metas-muse-the-most-boring-job-i-had-it-found-5350-a-year/transcript.md) (2026-09-29)

@@ -1,7 +1,8 @@
 # Prompting
 
-Episodes discussing **Prompting** (258 episodes):
+Episodes discussing **Prompting** (259 episodes):
 
+- [3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model](../episodes/2026-12-23-3-ai-skills-for-2027-that-can-give-you-an-edge-over-someone-using-the-same-model/transcript.md) (2026-12-23)
 - [You Can Show GPT-6.3 Astra What You Want Instead Of Typing It](../episodes/2026-12-18-you-can-show-gpt-63-astra-what-you-want-instead-of-typing-it/transcript.md) (2026-12-18)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [How to survive the AI career evolution #careertips #ai](../episodes/2026-12-09-how-to-survive-the-ai-career-evolution-careertips-ai/transcript.md) (2026-12-09)
