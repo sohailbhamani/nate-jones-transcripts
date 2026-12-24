@@ -1,18 +1,18 @@
 # Nate B Jones Podcast Index
 
-Index of 928 episodes across 121 topics.
+Index of 929 episodes across 121 topics.
 
 ## Topics
 
 - [Frameworks](frameworks.md) (707 episodes)
 - [Ai Tools](ai-tools.md) (641 episodes)
 - [Make](make.md) (640 episodes)
-- [Ai Strategy](ai-strategy.md) (607 episodes)
+- [Ai Strategy](ai-strategy.md) (608 episodes)
 - [Coding](coding.md) (549 episodes)
 - [Product Management](product-management.md) (514 episodes)
 - [Ai News](ai-news.md) (454 episodes)
-- [Anthropic](anthropic.md) (436 episodes)
-- [Ai Agents](ai-agents.md) (421 episodes)
+- [Anthropic](anthropic.md) (437 episodes)
+- [Ai Agents](ai-agents.md) (422 episodes)
 - [Career](career.md) (409 episodes)
 - [Claude](claude.md) (405 episodes)
 - [Openai](openai.md) (388 episodes)
@@ -51,8 +51,8 @@ Index of 928 episodes across 121 topics.
 - [Copilot](copilot.md) (48 episodes)
 - [Aws](aws.md) (47 episodes)
 - [Stripe](stripe.md) (45 episodes)
+- [Opinion](opinion.md) (44 episodes)
 - [Lovable](lovable.md) (44 episodes)
-- [Opinion](opinion.md) (43 episodes)
 - [Linkedin](linkedin.md) (42 episodes)
 - [Notion](notion.md) (36 episodes)
 - [Computer Use](computer-use.md) (36 episodes)
@@ -113,8 +113,8 @@ Index of 928 episodes across 121 topics.
 - [Stable Diffusion](stable-diffusion.md) (2 episodes)
 - [Chroma](chroma.md) (2 episodes)
 - [Alfred](alfred.md) (2 episodes)
-- [Cowork](cowork.md) (2 episodes)
 - [Claude Cowork](claude-cowork.md) (2 episodes)
+- [Cowork](cowork.md) (2 episodes)
 - [Browser Company](browser-company.md) (2 episodes)
 - [Ollama](ollama.md) (2 episodes)
 - [Mongodb](mongodb.md) (2 episodes)

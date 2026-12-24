@@ -1,7 +1,8 @@
 # Ai Strategy
 
-Episodes discussing **Ai Strategy** (607 episodes):
+Episodes discussing **Ai Strategy** (608 episodes):
 
+- [What happens when millions of AI agents go rogue? #ai #futurology #tech](../episodes/2026-12-24-what-happens-when-millions-of-ai-agents-go-rogue-ai-futurology-tech/transcript.md) (2026-12-24)
 - [Your AI Agents Should Keep What They Learn When You Swap The Model](../episodes/2026-12-20-your-ai-agents-should-keep-what-they-learn-when-you-swap-the-model/transcript.md) (2026-12-20)
 - [You Can Show GPT-6.3 Astra What You Want Instead Of Typing It](../episodes/2026-12-18-you-can-show-gpt-63-astra-what-you-want-instead-of-typing-it/transcript.md) (2026-12-18)
 - [What my family was hiding… discovered by AI (GPT Astra 6.3)  🔎 #ai #history #familytree](../episodes/2026-12-17-what-my-family-was-hiding-discovered-by-ai-gpt-astra-63-ai-history-familytree/transcript.md) (2026-12-17)

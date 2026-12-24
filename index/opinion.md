@@ -1,7 +1,8 @@
 # Opinion
 
-Episodes discussing **Opinion** (43 episodes):
+Episodes discussing **Opinion** (44 episodes):
 
+- [What happens when millions of AI agents go rogue? #ai #futurology #tech](../episodes/2026-12-24-what-happens-when-millions-of-ai-agents-go-rogue-ai-futurology-tech/transcript.md) (2026-12-24)
 - [Is this the start of a new biological era? #ai #science #future](../episodes/2026-12-19-is-this-the-start-of-a-new-biological-era-ai-science-future/transcript.md) (2026-12-19)
 - [Get Paid up to $8k/Month by OpenAI to help small businesses #ai #business #sidehustle](../episodes/2026-12-07-get-paid-up-to-8kmonth-by-openai-to-help-small-businesses-ai-business-sidehustle/transcript.md) (2026-12-07)
 - [Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.](../episodes/2026-12-06-leopold-aschenbrenners-2027-predictions-miss-how-companies-actually-change/transcript.md) (2026-12-06)

@@ -1,10 +1,54 @@
 {
-  "total_videos": 928,
+  "total_videos": 929,
   "date_range": {
-    "newest": "2026-12-23",
+    "newest": "2026-12-24",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "What happens when millions of AI agents go rogue? #ai #futurology #tech",
+      "video_id": "wDkeDFXHNvE",
+      "youtube_url": "https://www.youtube.com/watch?v=wDkeDFXHNvE",
+      "publish_date": "2026-12-24",
+      "duration": "2:32",
+      "duration_seconds": 152,
+      "view_count": 7725,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Analyzing AI risks using the latest METR report. Learn how to manage agent-level data and compute resources for your own projects.\n\nMETR has gained access to significant compute resources and employee-level data from Anthropic, providing a rare look at how millions of agents behave in the wild. This report exposes the technical hurdles of monitoring automated systems at scale and why current oversight methods are struggling to keep up with the complexity of modern agentic workflows.\n\nWe break down the logic behind the going to win strategy and the concept of thinking more when evaluating model performance. If you are building or deploying autonomous systems, understanding these potential points of failure is critical for maintaining safety. By analyzing these specific risks, you can better prepare your infrastructure for the next generation of model updates.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think your current agent safety protocols would survive an audit.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "AI risks",
+        "METR report",
+        "agent-level data",
+        "going to win strategy",
+        "thinking more",
+        "ai safety",
+        "openai",
+        "ai agents",
+        "anthropic",
+        "ai news",
+        "ai"
+      ],
+      "content_type": "Opinion",
+      "primary_topic": "AI Agents",
+      "difficulty": "Intermediate",
+      "audience": [
+        "General"
+      ],
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "products": [],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "#ai #futurology #tech\nThere's a new report on AI risks that you need to pay attention to"
+      ],
+      "transcript_chars": 2582,
+      "folder": "2026-12-24-what-happens-when-millions-of-ai-agents-go-rogue-ai-futurology-tech"
+    },
     {
       "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
       "video_id": "we5kyHc751I",
