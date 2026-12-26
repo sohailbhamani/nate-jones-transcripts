@@ -1,7 +1,8 @@
 # Tutorial
 
-Episodes discussing **Tutorial** (298 episodes):
+Episodes discussing **Tutorial** (299 episodes):
 
+- [Don't build your game with LLMs yet #coding #indiedev](../episodes/2026-12-26-dont-build-your-game-with-llms-yet-coding-indiedev/transcript.md) (2026-12-26)
 - [Can ChatGPT see your lies? #chatgpt #artificialintelligence #future](../episodes/2026-12-21-can-chatgpt-see-your-lies-chatgpt-artificialintelligence-future/transcript.md) (2026-12-21)
 - [You Can Show GPT-6.3 Astra What You Want Instead Of Typing It](../episodes/2026-12-18-you-can-show-gpt-63-astra-what-you-want-instead-of-typing-it/transcript.md) (2026-12-18)
 - [What my family was hiding… discovered by AI (GPT Astra 6.3)  🔎 #ai #history #familytree](../episodes/2026-12-17-what-my-family-was-hiding-discovered-by-ai-gpt-astra-63-ai-history-familytree/transcript.md) (2026-12-17)

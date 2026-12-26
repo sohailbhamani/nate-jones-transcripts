@@ -1,10 +1,51 @@
 {
-  "total_videos": 929,
+  "total_videos": 930,
   "date_range": {
-    "newest": "2026-12-24",
+    "newest": "2026-12-26",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Don't build your game with LLMs yet #coding #indiedev",
+      "video_id": "PKDkysJf4Ck",
+      "youtube_url": "https://www.youtube.com/watch?v=PKDkysJf4Ck",
+      "publish_date": "2026-12-26",
+      "duration": "0:25",
+      "duration_seconds": 25,
+      "view_count": 2984,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "LLM performance testing shows that deterministic code often outperforms AI models in specific tasks. See the data from 6,500 games.\n\nRunning thousands of Pac-Man simulations reveals a clear gap between scripted logic and modern language models. While LLMs like Haiku and Jev are powerful for many tasks, they struggle to match the consistency of deterministic code when gameplay precision is required. This comparison highlights why you should think twice before relying on an AI model for tasks that demand high accuracy.\n\nWe break down the results of this massive game performance test to help you understand where machine learning hits its limits. Choosing the right tool for the job is a critical AI strategy, and seeing where models fail is just as important as knowing where they excel.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think deterministic approaches will remain superior to AI for game logic.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "LLM performance",
+        "deterministic code",
+        "AI model",
+        "game performance",
+        "ai",
+        "pac man"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers"
+      ],
+      "entities": {
+        "companies": [],
+        "people": [],
+        "products": [
+          "Claude",
+          "Claude Code",
+          "Haiku"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# Don't build your game with LLMs yet #coding #indiedev\nI had Claude code build me a whole series of agents"
+      ],
+      "transcript_chars": 334,
+      "folder": "2026-12-26-dont-build-your-game-with-llms-yet-coding-indiedev"
+    },
     {
       "title": "What happens when millions of AI agents go rogue? #ai #futurology #tech",
       "video_id": "wDkeDFXHNvE",
