@@ -1,7 +1,8 @@
 # Tutorial
 
-Episodes discussing **Tutorial** (299 episodes):
+Episodes discussing **Tutorial** (300 episodes):
 
+- [People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?](../episodes/2026-12-27-people-lost-16-billion-to-fraud-in-2025-how-do-you-protect-your-family-in-2027/transcript.md) (2026-12-27)
 - [Don't build your game with LLMs yet #coding #indiedev](../episodes/2026-12-26-dont-build-your-game-with-llms-yet-coding-indiedev/transcript.md) (2026-12-26)
 - [Can ChatGPT see your lies? #chatgpt #artificialintelligence #future](../episodes/2026-12-21-can-chatgpt-see-your-lies-chatgpt-artificialintelligence-future/transcript.md) (2026-12-21)
 - [You Can Show GPT-6.3 Astra What You Want Instead Of Typing It](../episodes/2026-12-18-you-can-show-gpt-63-astra-what-you-want-instead-of-typing-it/transcript.md) (2026-12-18)

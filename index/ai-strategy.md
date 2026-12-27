@@ -1,7 +1,8 @@
 # Ai Strategy
 
-Episodes discussing **Ai Strategy** (609 episodes):
+Episodes discussing **Ai Strategy** (610 episodes):
 
+- [People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?](../episodes/2026-12-27-people-lost-16-billion-to-fraud-in-2025-how-do-you-protect-your-family-in-2027/transcript.md) (2026-12-27)
 - [Don't build your game with LLMs yet #coding #indiedev](../episodes/2026-12-26-dont-build-your-game-with-llms-yet-coding-indiedev/transcript.md) (2026-12-26)
 - [What happens when millions of AI agents go rogue? #ai #futurology #tech](../episodes/2026-12-24-what-happens-when-millions-of-ai-agents-go-rogue-ai-futurology-tech/transcript.md) (2026-12-24)
 - [Your AI Agents Should Keep What They Learn When You Swap The Model](../episodes/2026-12-20-your-ai-agents-should-keep-what-they-learn-when-you-swap-the-model/transcript.md) (2026-12-20)

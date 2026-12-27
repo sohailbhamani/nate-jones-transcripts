@@ -1,7 +1,8 @@
 # Google
 
-Episodes discussing **Google** (321 episodes):
+Episodes discussing **Google** (322 episodes):
 
+- [People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?](../episodes/2026-12-27-people-lost-16-billion-to-fraud-in-2025-how-do-you-protect-your-family-in-2027/transcript.md) (2026-12-27)
 - [AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.](../episodes/2026-12-16-ai-keeps-getting-better-at-hacking-amazon-may-have-found-a-fix/transcript.md) (2026-12-16)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)](../episodes/2026-12-08-7-ai-predictions-for-2027-and-why-you-can-stop-chasing-every-release/transcript.md) (2026-12-08)
