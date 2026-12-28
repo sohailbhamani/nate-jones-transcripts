@@ -1,10 +1,52 @@
 {
-  "total_videos": 931,
+  "total_videos": 932,
   "date_range": {
-    "newest": "2026-12-27",
+    "newest": "2026-12-28",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Why your PM job might vanish by 2027 #ai #productmanagement",
+      "video_id": "DgbWsJM1eY8",
+      "youtube_url": "https://www.youtube.com/watch?v=DgbWsJM1eY8",
+      "publish_date": "2026-12-28",
+      "duration": "0:57",
+      "duration_seconds": 57,
+      "view_count": 461,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Use AI for product job interviews to turn messy requirements into clean, engineer-readable documentation. This workflow makes your prototyping process more predictable.\n\nIn 2027, the daily use of AI in product development goes beyond simple generation. We look at how to process chaotic input into structured technical requirements that actually guide your engineers. By documenting your initial requirements clearly, you create a prototype that reflects your exact intent rather than guessing at customer behavior.\n\nThis approach is essential for product managers who need to maintain clear technical specifications while working at high speed. You will learn how to bridge the gap between messy requirements and the final build, ensuring your development cycle stays aligned with your product roadmap. Mastering this documentation process turns AI from a simple assistant into a reliable tool for managing complex product development cycles.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think your current prototyping process will hold up in 2027.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "AI for product job interviews",
+        "product development",
+        "technical requirements",
+        "prototyping process",
+        "product development process",
+        "product management"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "Career",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [],
+        "people": [],
+        "products": [
+          "Claude",
+          "Copilot"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# Why your PM job might vanish by 2027 #ai #productmanagement\nLet's imagine you're interviewing for a product job in January of 2027"
+      ],
+      "transcript_chars": 989,
+      "folder": "2026-12-28-why-your-pm-job-might-vanish-by-2027-ai-productmanagement"
+    },
     {
       "title": "People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?",
       "video_id": "wtEzkMzKj1A",

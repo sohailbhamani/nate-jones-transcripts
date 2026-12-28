@@ -1,7 +1,8 @@
 # Anthropic
 
-Episodes discussing **Anthropic** (438 episodes):
+Episodes discussing **Anthropic** (439 episodes):
 
+- [Why your PM job might vanish by 2027 #ai #productmanagement](../episodes/2026-12-28-why-your-pm-job-might-vanish-by-2027-ai-productmanagement/transcript.md) (2026-12-28)
 - [Don't build your game with LLMs yet #coding #indiedev](../episodes/2026-12-26-dont-build-your-game-with-llms-yet-coding-indiedev/transcript.md) (2026-12-26)
 - [What happens when millions of AI agents go rogue? #ai #futurology #tech](../episodes/2026-12-24-what-happens-when-millions-of-ai-agents-go-rogue-ai-futurology-tech/transcript.md) (2026-12-24)
 - [SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else](../episodes/2026-12-22-saas-isnt-dead-claude-code-and-codex-still-left-10-billion-a-year-for-everybody/transcript.md) (2026-12-22)

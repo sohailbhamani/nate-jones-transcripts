@@ -1,7 +1,8 @@
 # Copilot
 
-Episodes discussing **Copilot** (48 episodes):
+Episodes discussing **Copilot** (49 episodes):
 
+- [Why your PM job might vanish by 2027 #ai #productmanagement](../episodes/2026-12-28-why-your-pm-job-might-vanish-by-2027-ai-productmanagement/transcript.md) (2026-12-28)
 - [Why The AI Your Company Gave You Feels So Bad.](../episodes/2026-12-15-why-the-ai-your-company-gave-you-feels-so-bad/transcript.md) (2026-12-15)
 - [The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.](../episodes/2026-12-02-the-app-era-is-ending-even-salesforce-says-you-might-never-need-to-log-in-again/transcript.md) (2026-12-02)
 - [Salesforce Just Helped Microsoft. You're Picking The Winner Of A Trillion-Dollar Fight.](../episodes/2026-11-01-salesforce-just-helped-microsoft-youre-picking-the-winner-of-a-trillion-dollar-f/transcript.md) (2026-11-01)

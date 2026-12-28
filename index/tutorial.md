@@ -1,7 +1,8 @@
 # Tutorial
 
-Episodes discussing **Tutorial** (300 episodes):
+Episodes discussing **Tutorial** (301 episodes):
 
+- [Why your PM job might vanish by 2027 #ai #productmanagement](../episodes/2026-12-28-why-your-pm-job-might-vanish-by-2027-ai-productmanagement/transcript.md) (2026-12-28)
 - [People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?](../episodes/2026-12-27-people-lost-16-billion-to-fraud-in-2025-how-do-you-protect-your-family-in-2027/transcript.md) (2026-12-27)
 - [Don't build your game with LLMs yet #coding #indiedev](../episodes/2026-12-26-dont-build-your-game-with-llms-yet-coding-indiedev/transcript.md) (2026-12-26)
 - [Can ChatGPT see your lies? #chatgpt #artificialintelligence #future](../episodes/2026-12-21-can-chatgpt-see-your-lies-chatgpt-artificialintelligence-future/transcript.md) (2026-12-21)
