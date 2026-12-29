@@ -1,10 +1,87 @@
 {
-  "total_videos": 932,
+  "total_videos": 933,
   "date_range": {
-    "newest": "2026-12-28",
+    "newest": "2026-12-29",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model",
+      "video_id": "zoQIBh8mDkA",
+      "youtube_url": "https://www.youtube.com/watch?v=zoQIBh8mDkA",
+      "publish_date": "2026-12-29",
+      "duration": "20:03",
+      "duration_seconds": 1203,
+      "view_count": 54,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "I tested Anthropic's new Claude models, Sonnet 5.6 and Opus 5.6, on the same jobs to see which work goes to the cheaper Sonnet, when Opus earns its price, and how to tell whether a second AI is worth paying for. The test kit is in the full post.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/claude-sonnet-vs-opus-5-6?utm_source=youtube&utm_medium=video&utm_campaign=claude-sonnet-vs-opus-5-6-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=claude-sonnet-vs-opus-5-6-launch&utm_content=description\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb Newsletter: https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=claude-sonnet-vs-opus-5-6-launch&utm_content=description\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nComparing Claude model performance shows that using a more powerful AI model does not always guarantee better results.\n\nTesting Claude Opus 5.6 and Sonnet 5.6 alongside OpenAI Astra reveals a counterintuitive outcome. When Opus provided the orchestration instructions, Astra frequently missed errors, while the less expensive Sonnet model produced more reliable performance. This suggests that the complexity of the larger model can sometimes negatively impact the effectiveness of a secondary checker.\n\nUnderstanding how to optimize your model selection is critical for building reliable agentic workflows. We break down these findings to help you determine which model to choose when precision and error detection are the priority. Relying on the most advanced AI model is not a substitute for testing how different architectures interact in your specific pipeline.\n\nIn this video, I share the inside scoop on what Sonnet and Opus 5.6 are each good for:\n- Why both 5.6 models caught a loading dock mistake the older models missed\n- How Sonnet and Opus did as orchestrators for Astra and Neon reviewing code\n- What a snowstorm film and 94 extension cords show about each model\n- Where I use Sonnet, where I use Opus, and how to switch\n\nGive Sonnet the jobs where you already know the right answer, save Opus for open-ended work, and test any second AI before you pay for it.\n\nChapters:\n\n00:00 The expensive boss\n00:51 How long did the loading dock sit empty?\n03:07 Who should check the code?\n06:10 The Friday meeting test\n09:40 Opus and the snowstorm film\n11:44 Claude-lish, extension cords and plastic owls\n14:57 How to steer a proactive model\n16:25 When I choose Sonnet or Opus\n17:49 Run the test on your own work\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think model size or architecture matters more for your current workflows.\n",
+      "yt_tags": [
+        "opus 5.6 vs sonnet 5.6",
+        "Claude model performance",
+        "Opus 5.6",
+        "Sonnet 5.6",
+        "OpenAI Astra",
+        "agentic workflows",
+        "nate b jones",
+        "nate jones",
+        "artificial intelligence",
+        "AI",
+        "AI news",
+        "AI tools",
+        "machine learning",
+        "generative AI",
+        "ChatGPT",
+        "Claude",
+        "AI prompts",
+        "AI strategy",
+        "tech news",
+        "claude opus 5.6",
+        "claude sonnet 5.6",
+        "sonnet vs opus",
+        "claude code",
+        "anthropic",
+        "openai astra",
+        "gemini neon",
+        "which claude model to use",
+        "ai code review",
+        "multi model ai workflow"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Google",
+          "Slack"
+        ],
+        "people": [],
+        "products": [
+          "Claude",
+          "Claude Code",
+          "Gemini",
+          "Make",
+          "Opus",
+          "Sonnet"
+        ],
+        "models": [
+          "Claude Opus",
+          "Gemini"
+        ]
+      },
+      "concepts": [],
+      "summary": [
+        "6: How To Know When to Use Each Model\nYou've probably seen people set up Claude Opus as the boss and have another AI check its work"
+      ],
+      "transcript_chars": 20368,
+      "folder": "2026-12-29-i-tested-sonnet-56-vs-opus-56-how-to-know-when-to-use-each-model"
+    },
     {
       "title": "Why your PM job might vanish by 2027 #ai #productmanagement",
       "video_id": "DgbWsJM1eY8",

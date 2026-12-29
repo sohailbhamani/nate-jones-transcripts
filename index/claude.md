@@ -1,7 +1,8 @@
 # Claude
 
-Episodes discussing **Claude** (407 episodes):
+Episodes discussing **Claude** (408 episodes):
 
+- [I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model](../episodes/2026-12-29-i-tested-sonnet-56-vs-opus-56-how-to-know-when-to-use-each-model/transcript.md) (2026-12-29)
 - [Why your PM job might vanish by 2027 #ai #productmanagement](../episodes/2026-12-28-why-your-pm-job-might-vanish-by-2027-ai-productmanagement/transcript.md) (2026-12-28)
 - [Don't build your game with LLMs yet #coding #indiedev](../episodes/2026-12-26-dont-build-your-game-with-llms-yet-coding-indiedev/transcript.md) (2026-12-26)
 - [SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else](../episodes/2026-12-22-saas-isnt-dead-claude-code-and-codex-still-left-10-billion-a-year-for-everybody/transcript.md) (2026-12-22)

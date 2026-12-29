@@ -1,7 +1,8 @@
 # Ai Tools
 
-Episodes discussing **Ai Tools** (643 episodes):
+Episodes discussing **Ai Tools** (644 episodes):
 
+- [I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model](../episodes/2026-12-29-i-tested-sonnet-56-vs-opus-56-how-to-know-when-to-use-each-model/transcript.md) (2026-12-29)
 - [Why your PM job might vanish by 2027 #ai #productmanagement](../episodes/2026-12-28-why-your-pm-job-might-vanish-by-2027-ai-productmanagement/transcript.md) (2026-12-28)
 - [Don't build your game with LLMs yet #coding #indiedev](../episodes/2026-12-26-dont-build-your-game-with-llms-yet-coding-indiedev/transcript.md) (2026-12-26)
 - [3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model](../episodes/2026-12-23-3-ai-skills-for-2027-that-can-give-you-an-edge-over-someone-using-the-same-model/transcript.md) (2026-12-23)

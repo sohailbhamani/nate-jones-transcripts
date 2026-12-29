@@ -1,7 +1,8 @@
 # Opus
 
-Episodes discussing **Opus** (88 episodes):
+Episodes discussing **Opus** (89 episodes):
 
+- [I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model](../episodes/2026-12-29-i-tested-sonnet-56-vs-opus-56-how-to-know-when-to-use-each-model/transcript.md) (2026-12-29)
 - [GPT-6.2 Astra got brutal reviews. Gemini 4 Neon got raves. Here's why both are right.](../episodes/2026-11-23-gpt-62-astra-got-brutal-reviews-gemini-4-neon-got-raves-heres-why-both-are-right/transcript.md) (2026-11-23)
 - [Fable 5.2 Is really good and really expensive. So, when should you use it?](../episodes/2026-11-12-fable-52-is-really-good-and-really-expensive-so-when-should-you-use-it/transcript.md) (2026-11-12)
 - [Anthropic Just Filed Its S-1. Here's What The Headlines Are Missing.](../episodes/2026-10-28-anthropic-just-filed-its-s-1-heres-what-the-headlines-are-missing/transcript.md) (2026-10-28)
