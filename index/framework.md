@@ -1,7 +1,8 @@
 # Framework
 
-Episodes discussing **Framework** (238 episodes):
+Episodes discussing **Framework** (239 episodes):
 
+- [Does Claude Desktop have a secret spyware module? #privacy #tech](../episodes/2026-12-30-does-claude-desktop-have-a-secret-spyware-module-privacy-tech/transcript.md) (2026-12-30)
 - [3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model](../episodes/2026-12-23-3-ai-skills-for-2027-that-can-give-you-an-edge-over-someone-using-the-same-model/transcript.md) (2026-12-23)
 - [Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?](../episodes/2026-12-10-your-boss-wants-an-ai-swarm-because-anthropic-used-16-agents-to-build-a-compiler/transcript.md) (2026-12-10)
 - [Did AI just break encryption? ⚠️  What the NSA warning means for you. #ai #quantum #cybersecurity](../episodes/2026-12-04-did-ai-just-break-encryption-what-the-nsa-warning-means-for-you-ai-quantum-cyber/transcript.md) (2026-12-04)

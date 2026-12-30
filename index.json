@@ -1,10 +1,56 @@
 {
-  "total_videos": 933,
+  "total_videos": 934,
   "date_range": {
-    "newest": "2026-12-29",
+    "newest": "2026-12-30",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Does Claude Desktop have a secret spyware module? #privacy #tech",
+      "video_id": "CsP_Ae7h3UU",
+      "youtube_url": "https://www.youtube.com/watch?v=CsP_Ae7h3UU",
+      "publish_date": "2026-12-30",
+      "duration": "2:15",
+      "duration_seconds": 135,
+      "view_count": 14136,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "My Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nResearchers identified an encrypted device inspection module called Umber Finch in Claude Desktop. Here is the reality of this software.\n\nAfter finding this binary file during an offline Windows test, analysts are classifying the module as spyware. This video examines the technical evidence behind that claim and evaluates whether the classification holds up under scrutiny. We analyze the function of this module to determine if it truly represents a security risk or if the behavior is misunderstood.\n\nUnderstanding how your desktop applications operate is essential for maintaining digital privacy. By looking at how Claude Desktop manages background processes, you can better decide if your current AI tools are behaving as expected. This breakdown provides the context needed to assess the impact of this discovery on your own machine.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think this software behavior qualifies as spyware.\n",
+      "yt_tags": [
+        "Umber Finch",
+        "Claude Desktop",
+        "spyware",
+        "device inspection",
+        "binary file",
+        "claude desktop app",
+        "ai privacy",
+        "cybersecurity news",
+        "claude ai",
+        "ai news"
+      ],
+      "content_type": "Framework",
+      "primary_topic": "AI Tools",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives"
+      ],
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "products": [
+          "Claude"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "#privacy #tech\nClaude has put effectively spyware on our computers and we need to talk about it"
+      ],
+      "transcript_chars": 1800,
+      "folder": "2026-12-30-does-claude-desktop-have-a-secret-spyware-module-privacy-tech"
+    },
     {
       "title": "I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model",
       "video_id": "zoQIBh8mDkA",

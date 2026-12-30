@@ -1,20 +1,20 @@
 # Nate B Jones Podcast Index
 
-Index of 933 episodes across 121 topics.
+Index of 934 episodes across 121 topics.
 
 ## Topics
 
-- [Frameworks](frameworks.md) (708 episodes)
-- [Ai Tools](ai-tools.md) (644 episodes)
+- [Frameworks](frameworks.md) (709 episodes)
+- [Ai Tools](ai-tools.md) (645 episodes)
 - [Make](make.md) (642 episodes)
 - [Ai Strategy](ai-strategy.md) (611 episodes)
-- [Coding](coding.md) (553 episodes)
+- [Coding](coding.md) (554 episodes)
 - [Product Management](product-management.md) (515 episodes)
 - [Ai News](ai-news.md) (454 episodes)
-- [Anthropic](anthropic.md) (440 episodes)
+- [Anthropic](anthropic.md) (441 episodes)
 - [Ai Agents](ai-agents.md) (423 episodes)
 - [Career](career.md) (412 episodes)
-- [Claude](claude.md) (408 episodes)
+- [Claude](claude.md) (409 episodes)
 - [Openai](openai.md) (389 episodes)
 - [Workflows](workflows.md) (370 episodes)
 - [Leadership](leadership.md) (367 episodes)
@@ -22,7 +22,7 @@ Index of 933 episodes across 121 topics.
 - [Google](google.md) (323 episodes)
 - [Tutorial](tutorial.md) (302 episodes)
 - [Prompting](prompting.md) (259 episodes)
-- [Framework](framework.md) (238 episodes)
+- [Framework](framework.md) (239 episodes)
 - [News Roundup](news-roundup.md) (179 episodes)
 - [Microsoft](microsoft.md) (179 episodes)
 - [Gemini](gemini.md) (179 episodes)
@@ -120,8 +120,8 @@ Index of 933 episodes across 121 topics.
 - [Mongodb](mongodb.md) (2 episodes)
 - [Palantir](palantir.md) (1 episodes)
 - [Anthropic Api](anthropic-api.md) (1 episodes)
-- [Duolingo](duolingo.md) (1 episodes)
 - [Fiverr](fiverr.md) (1 episodes)
+- [Duolingo](duolingo.md) (1 episodes)
 - [Qualcomm](qualcomm.md) (1 episodes)
 - [Raycast](raycast.md) (1 episodes)
 - [Pinecone](pinecone.md) (1 episodes)
