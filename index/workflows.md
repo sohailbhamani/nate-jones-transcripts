@@ -1,7 +1,8 @@
 # Workflows
 
-Episodes discussing **Workflows** (370 episodes):
+Episodes discussing **Workflows** (371 episodes):
 
+- [Is your AI agent a security risk? 🤖 #ai #cybersecurity #tech](../episodes/2026-12-30-is-your-ai-agent-a-security-risk-ai-cybersecurity-tech/transcript.md) (2026-12-30)
 - [Why you need to update to iOS 17.3.1 NOW #iphone #ios17 #tech](../episodes/2026-12-23-why-you-need-to-update-to-ios-1731-now-iphone-ios17-tech/transcript.md) (2026-12-23)
 - [You Can Show GPT-6.3 Astra What You Want Instead Of Typing It](../episodes/2026-12-18-you-can-show-gpt-63-astra-what-you-want-instead-of-typing-it/transcript.md) (2026-12-18)
 - [Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)](../episodes/2026-12-13-lean-is-the-discovery-of-the-year-and-its-not-just-because-of-security/transcript.md) (2026-12-13)

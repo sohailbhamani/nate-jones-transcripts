@@ -1,29 +1,29 @@
 # Nate B Jones Podcast Index
 
-Index of 934 episodes across 121 topics.
+Index of 935 episodes across 121 topics.
 
 ## Topics
 
-- [Frameworks](frameworks.md) (709 episodes)
+- [Frameworks](frameworks.md) (710 episodes)
 - [Ai Tools](ai-tools.md) (645 episodes)
-- [Make](make.md) (642 episodes)
+- [Make](make.md) (643 episodes)
 - [Ai Strategy](ai-strategy.md) (611 episodes)
-- [Coding](coding.md) (554 episodes)
+- [Coding](coding.md) (555 episodes)
 - [Product Management](product-management.md) (515 episodes)
-- [Ai News](ai-news.md) (454 episodes)
+- [Ai News](ai-news.md) (455 episodes)
 - [Anthropic](anthropic.md) (441 episodes)
-- [Ai Agents](ai-agents.md) (423 episodes)
+- [Ai Agents](ai-agents.md) (424 episodes)
 - [Career](career.md) (412 episodes)
 - [Claude](claude.md) (409 episodes)
 - [Openai](openai.md) (389 episodes)
-- [Workflows](workflows.md) (370 episodes)
+- [Workflows](workflows.md) (371 episodes)
 - [Leadership](leadership.md) (367 episodes)
 - [Tutorials](tutorials.md) (354 episodes)
 - [Google](google.md) (323 episodes)
 - [Tutorial](tutorial.md) (302 episodes)
 - [Prompting](prompting.md) (259 episodes)
 - [Framework](framework.md) (239 episodes)
-- [News Roundup](news-roundup.md) (179 episodes)
+- [News Roundup](news-roundup.md) (180 episodes)
 - [Microsoft](microsoft.md) (179 episodes)
 - [Gemini](gemini.md) (179 episodes)
 - [Deep Dive](deep-dive.md) (162 episodes)
@@ -40,8 +40,8 @@ Index of 934 episodes across 121 topics.
 - [Deep Dives](deep-dives.md) (103 episodes)
 - [Github](github.md) (101 episodes)
 - [Mcp](mcp.md) (98 episodes)
-- [Nvidia](nvidia.md) (96 episodes)
 - [Apple](apple.md) (96 episodes)
+- [Nvidia](nvidia.md) (96 episodes)
 - [Opus](opus.md) (89 episodes)
 - [Codex](codex.md) (77 episodes)
 - [Artifacts](artifacts.md) (76 episodes)

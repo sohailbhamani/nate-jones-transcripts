@@ -1,5 +1,5 @@
 {
-  "total_videos": 934,
+  "total_videos": 935,
   "date_range": {
     "newest": "2026-12-30",
     "oldest": "2024-05-21"
@@ -50,6 +50,47 @@
       ],
       "transcript_chars": 1800,
       "folder": "2026-12-30-does-claude-desktop-have-a-secret-spyware-module-privacy-tech"
+    },
+    {
+      "title": "Is your AI agent a security risk? \ud83e\udd16 #ai #cybersecurity #tech",
+      "video_id": "6OiHiZy9WbM",
+      "youtube_url": "https://www.youtube.com/watch?v=6OiHiZy9WbM",
+      "publish_date": "2026-12-30",
+      "duration": "0:57",
+      "duration_seconds": 57,
+      "view_count": 2111,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "Learn how to use AI agents for bank account updates by automating internal ticket processes. Secure your family finances in 2027.\n\nThis video explains how an AI agent can handle sensitive tasks like changing bank accounts by linking automated ticket systems to supplier records. While a basic agent might only open a ticket, you can bridge the gap between AI automation and your backend systems to achieve real results. This approach is designed for those who want to move beyond simple prompts and start building functional, secure workflows.\n\nBy connecting your AI agent to your supplier records, you create a system that executes changes once a ticket is verified. We cover the technical logic required to ensure these updates remain accurate and safe. Understanding how to integrate these tools is essential for anyone looking to protect their family assets using the latest technology.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think automating financial workflows is the best way to keep your accounts secure.\n\nMy Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n",
+      "yt_tags": [
+        "AI agent",
+        "bank account",
+        "automated ticket",
+        "supplier records",
+        "AI skills",
+        "ai",
+        "ai agents",
+        "artificial intelligence"
+      ],
+      "content_type": "News Roundup",
+      "primary_topic": "AI Agents",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers"
+      ],
+      "entities": {
+        "companies": [],
+        "people": [],
+        "products": [
+          "Make"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "\ud83e\udd16 #ai #cybersecurity #tech\nSuppose you've got an AI agent that is reading your invoices, and I ask your engineering team, can that agent change the bank account we send money to"
+      ],
+      "transcript_chars": 919,
+      "folder": "2026-12-30-is-your-ai-agent-a-security-risk-ai-cybersecurity-tech"
     },
     {
       "title": "I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model",
