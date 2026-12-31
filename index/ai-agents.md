@@ -1,7 +1,8 @@
 # Ai Agents
 
-Episodes discussing **Ai Agents** (424 episodes):
+Episodes discussing **Ai Agents** (425 episodes):
 
+- [How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge](../episodes/2026-12-31-how-to-get-better-work-out-of-gpt-63-astra-put-gemini-4-neon-in-charge/transcript.md) (2026-12-31)
 - [Is your AI agent a security risk? 🤖 #ai #cybersecurity #tech](../episodes/2026-12-30-is-your-ai-agent-a-security-risk-ai-cybersecurity-tech/transcript.md) (2026-12-30)
 - [Don't build your game with LLMs yet #coding #indiedev](../episodes/2026-12-26-dont-build-your-game-with-llms-yet-coding-indiedev/transcript.md) (2026-12-26)
 - [What happens when millions of AI agents go rogue? #ai #futurology #tech](../episodes/2026-12-24-what-happens-when-millions-of-ai-agents-go-rogue-ai-futurology-tech/transcript.md) (2026-12-24)

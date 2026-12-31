@@ -1,7 +1,8 @@
 # Claude Code
 
-Episodes discussing **Claude Code** (129 episodes):
+Episodes discussing **Claude Code** (130 episodes):
 
+- [How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge](../episodes/2026-12-31-how-to-get-better-work-out-of-gpt-63-astra-put-gemini-4-neon-in-charge/transcript.md) (2026-12-31)
 - [I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model](../episodes/2026-12-29-i-tested-sonnet-56-vs-opus-56-how-to-know-when-to-use-each-model/transcript.md) (2026-12-29)
 - [Don't build your game with LLMs yet #coding #indiedev](../episodes/2026-12-26-dont-build-your-game-with-llms-yet-coding-indiedev/transcript.md) (2026-12-26)
 - [SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else](../episodes/2026-12-22-saas-isnt-dead-claude-code-and-codex-still-left-10-billion-a-year-for-everybody/transcript.md) (2026-12-22)

@@ -4,8 +4,8 @@ Transcript archive of [Nate B Jones](https://www.youtube.com/@NateBJones) YouTub
 
 ## Stats
 
-- **Videos Downloaded**: 935
-- **Date Range**: May 21, 2024 - Dec 30, 2026
+- **Videos Downloaded**: 936
+- **Date Range**: May 21, 2024 - Dec 31, 2026
 - **Sync**: Automated via GitHub Actions (midnight + noon CST)
 - **Last Updated**: Dec 31, 2026
 

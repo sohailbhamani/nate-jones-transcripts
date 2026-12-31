@@ -1,7 +1,8 @@
 # Microsoft
 
-Episodes discussing **Microsoft** (179 episodes):
+Episodes discussing **Microsoft** (180 episodes):
 
+- [How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge](../episodes/2026-12-31-how-to-get-better-work-out-of-gpt-63-astra-put-gemini-4-neon-in-charge/transcript.md) (2026-12-31)
 - [Why your PM job might vanish by 2027 #ai #productmanagement](../episodes/2026-12-28-why-your-pm-job-might-vanish-by-2027-ai-productmanagement/transcript.md) (2026-12-28)
 - [Is this the start of a new biological era? #ai #science #future](../episodes/2026-12-19-is-this-the-start-of-a-new-biological-era-ai-science-future/transcript.md) (2026-12-19)
 - [AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.](../episodes/2026-12-16-ai-keeps-getting-better-at-hacking-amazon-may-have-found-a-fix/transcript.md) (2026-12-16)

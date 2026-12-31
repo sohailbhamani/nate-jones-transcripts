@@ -1,10 +1,81 @@
 {
-  "total_videos": 935,
+  "total_videos": 936,
   "date_range": {
-    "newest": "2026-12-30",
+    "newest": "2026-12-31",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge",
+      "video_id": "wsTKtx5yhV4",
+      "youtube_url": "https://www.youtube.com/watch?v=wsTKtx5yhV4",
+      "publish_date": "2026-12-31",
+      "duration": "15:33",
+      "duration_seconds": 933,
+      "view_count": 17397,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "GPT-6.3 Astra agents built the same game twice for me. Astra ran one team, Google's Gemini 4 Neon ran the other, and Astra did much better work for Neon. I'll show you what Neon told Astra to do and how to try multi-agent orchestration in two browser tabs. The orchestration kit is in the full post.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/ai-agent-orchestration?utm_source=youtube&utm_medium=video&utm_campaign=ai-agent-orchestration-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=ai-agent-orchestration-launch&utm_content=description\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb Newsletter: https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=ai-agent-orchestration-launch&utm_content=description\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nStop asking which AI model is best. OpenAI's GPT 6.3 Astra shows that ownership and integration matter more than model power.\n\nComparing how Astra performs across different environments reveals a clear shift in the industry as of February 2026. While many users focus on choosing between opus vs astra, the real advantage comes from how these systems are deployed. When Astra worked for Google, it outperformed its own baseline, proving that the infrastructure surrounding the model is now the primary factor in success.\n\nWe examine why the question of who is in charge of these advanced systems has replaced the search for the single best model. If you are looking to build or deploy AI, understanding this shift is essential for your technical strategy. Whether you are interested in google ai pro integrations or exploring how to make games with ai, the focus must move from raw power to operational control.\n\nIn this video, I share the inside scoop on putting one AI in charge of another:\n- Why Neon's game makes you hurry to stock the vending machine\n- How Neon turned about 400 words from me into almost 10,000 for its agents\n- What happened when the browser test wouldn't open\n- How to try the handoff with Gemini and ChatGPT in two tabs\n\nTry it on work you know well and count the cost of the whole job, because an AI that manages the work more thoroughly can also use more tokens.\n\nPlay both games:\nNeon in charge: https://loose-change-neon.vercel.app/\nAstra in charge: https://loose-change-astra.vercel.app/\n\nChapters:\n\n00:00 Who put Astra to work?\n01:15 The first 30 seconds of each game\n01:56 How each lead divided the work\n02:54 The vending machine that sold diamonds\n04:17 How 400 words became almost 10,000\n05:02 The cold coffee bug\n06:39 What another AI is like to work with\n07:52 Try the handoff in two tabs\n09:26 T3 Code, privacy and account access\n11:28 What the whole job costs\n12:16 Looking for a pricing problem in Gong calls\n13:30 Benchmark the models on your work\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think model control or raw performance is more critical for your current projects.\n",
+      "yt_tags": [
+        "nate b jones",
+        "nate jones",
+        "artificial intelligence",
+        "AI",
+        "AI news",
+        "AI tools",
+        "machine learning",
+        "generative AI",
+        "ChatGPT",
+        "Claude",
+        "AI prompts",
+        "AI strategy",
+        "tech news",
+        "gpt 6.3 astra",
+        "gemini 4 neon",
+        "neon vs astra",
+        "ai agent orchestration",
+        "multi agent orchestration",
+        "openai codex",
+        "t3 code",
+        "how to use multiple ai agents",
+        "gemini and chatgpt together",
+        "opus vs astra",
+        "google ai pro",
+        "how to make games with ai"
+      ],
+      "content_type": "Tutorial",
+      "primary_topic": "Career",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Google",
+          "X"
+        ],
+        "people": [],
+        "products": [
+          "ChatGPT",
+          "Claude",
+          "Claude Code",
+          "Gemini",
+          "Codex",
+          "Make"
+        ],
+        "models": [
+          "Gemini"
+        ]
+      },
+      "concepts": [],
+      "summary": [
+        "3 Astra: Put Gemini 4 Neon In Charge\nWhich one of these two games did OpenAI's GPT-6"
+      ],
+      "transcript_chars": 16450,
+      "folder": "2026-12-31-how-to-get-better-work-out-of-gpt-63-astra-put-gemini-4-neon-in-charge"
+    },
     {
       "title": "Does Claude Desktop have a secret spyware module? #privacy #tech",
       "video_id": "CsP_Ae7h3UU",

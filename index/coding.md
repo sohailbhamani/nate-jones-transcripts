@@ -1,7 +1,8 @@
 # Coding
 
-Episodes discussing **Coding** (555 episodes):
+Episodes discussing **Coding** (556 episodes):
 
+- [How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge](../episodes/2026-12-31-how-to-get-better-work-out-of-gpt-63-astra-put-gemini-4-neon-in-charge/transcript.md) (2026-12-31)
 - [Does Claude Desktop have a secret spyware module? #privacy #tech](../episodes/2026-12-30-does-claude-desktop-have-a-secret-spyware-module-privacy-tech/transcript.md) (2026-12-30)
 - [Is your AI agent a security risk? 🤖 #ai #cybersecurity #tech](../episodes/2026-12-30-is-your-ai-agent-a-security-risk-ai-cybersecurity-tech/transcript.md) (2026-12-30)
 - [I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model](../episodes/2026-12-29-i-tested-sonnet-56-vs-opus-56-how-to-know-when-to-use-each-model/transcript.md) (2026-12-29)

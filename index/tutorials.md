@@ -1,7 +1,8 @@
 # Tutorials
 
-Episodes discussing **Tutorials** (354 episodes):
+Episodes discussing **Tutorials** (355 episodes):
 
+- [How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge](../episodes/2026-12-31-how-to-get-better-work-out-of-gpt-63-astra-put-gemini-4-neon-in-charge/transcript.md) (2026-12-31)
 - [I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model](../episodes/2026-12-29-i-tested-sonnet-56-vs-opus-56-how-to-know-when-to-use-each-model/transcript.md) (2026-12-29)
 - [People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?](../episodes/2026-12-27-people-lost-16-billion-to-fraud-in-2025-how-do-you-protect-your-family-in-2027/transcript.md) (2026-12-27)
 - [You Can Show GPT-6.3 Astra What You Want Instead Of Typing It](../episodes/2026-12-18-you-can-show-gpt-63-astra-what-you-want-instead-of-typing-it/transcript.md) (2026-12-18)

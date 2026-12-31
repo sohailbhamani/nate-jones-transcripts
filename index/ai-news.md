@@ -1,7 +1,8 @@
 # Ai News
 
-Episodes discussing **Ai News** (455 episodes):
+Episodes discussing **Ai News** (456 episodes):
 
+- [How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge](../episodes/2026-12-31-how-to-get-better-work-out-of-gpt-63-astra-put-gemini-4-neon-in-charge/transcript.md) (2026-12-31)
 - [Is your AI agent a security risk? 🤖 #ai #cybersecurity #tech](../episodes/2026-12-30-is-your-ai-agent-a-security-risk-ai-cybersecurity-tech/transcript.md) (2026-12-30)
 - [3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model](../episodes/2026-12-23-3-ai-skills-for-2027-that-can-give-you-an-edge-over-someone-using-the-same-model/transcript.md) (2026-12-23)
 - [Why you need to update to iOS 17.3.1 NOW #iphone #ios17 #tech](../episodes/2026-12-23-why-you-need-to-update-to-ios-1731-now-iphone-ios17-tech/transcript.md) (2026-12-23)
