@@ -1,7 +1,8 @@
 # Case Study
 
-Episodes discussing **Case Study** (8 episodes):
+Episodes discussing **Case Study** (9 episodes):
 
+- [Why devs are deleting Umberfinch #anthropic #claude #tech](../episodes/2027-01-01-why-devs-are-deleting-umberfinch-anthropic-claude-tech/transcript.md) (2027-01-01)
 - [Don't keep shipping  #AI #ChatGPT #Claude #productivity #AItips](../episodes/2026-10-19-dont-keep-shipping-ai-chatgpt-claude-productivity-aitips/transcript.md) (2026-10-19)
 - [I Stopped Installing Claude Skills. Here's What I Do Instead.](../episodes/2026-08-01-i-stopped-installing-claude-skills-heres-what-i-do-instead/transcript.md) (2026-08-01)
 - [ChatGPT convinced him he solved a million-dollar math problem #chatgpt #ai #deepmind](../episodes/2026-02-28-chatgpt-convinced-him-he-solved-a-million-dollar-math-problem-chatgpt-ai-deepmin/transcript.md) (2026-02-28)

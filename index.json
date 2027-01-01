@@ -1,10 +1,59 @@
 {
-  "total_videos": 936,
+  "total_videos": 937,
   "date_range": {
-    "newest": "2026-12-31",
+    "newest": "2027-01-01",
     "oldest": "2024-05-21"
   },
   "videos": [
+    {
+      "title": "Why devs are deleting Umberfinch #anthropic #claude #tech",
+      "video_id": "kp5ebqOQ6Kk",
+      "youtube_url": "https://www.youtube.com/watch?v=kp5ebqOQ6Kk",
+      "publish_date": "2027-01-01",
+      "duration": "2:54",
+      "duration_seconds": 174,
+      "view_count": 25769,
+      "author": "AI News & Strategy Daily | Nate B Jones",
+      "description": "My Links \ud83d\udd17 Newsletter: https://natesnewsletter.substack.com/\n\ud83d\udc49\ud83c\udffb X: https://x.com/natebjones\n\ud83d\udc49\ud83c\udffb TikTok: https://www.tiktok.com/@nate.b.jones\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/nate.b.jones\n\nIs Anthropic's Umberfinch software actually spyware? I investigate the code to see if your system is affected by this tool.\n\nRecent reports suggest this fraud-detection module exceeds its intended scope, raising serious concerns about digital privacy. I examine the technical evidence found within the Claude Desktop environment to determine if this software poses a legitimate security risk or if the behavior has been misinterpreted.\n\nUnderstanding how your desktop applications operate is essential for maintaining control over your machine. By auditing these background processes, you can better decide if your current AI tools are behaving as expected. This breakdown provides the context needed to assess the impact of this discovery on your own setup.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think this software behavior qualifies as spyware.\n",
+      "yt_tags": [
+        "Umberfinch",
+        "spyware",
+        "Claude Desktop",
+        "digital privacy",
+        "AI tools",
+        "claude spyware",
+        "dario amodei",
+        "anthropic",
+        "umber finch",
+        "tech news",
+        "nate b jones"
+      ],
+      "content_type": "Case Study",
+      "primary_topic": "AI Tools",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives"
+      ],
+      "entities": {
+        "companies": [
+          "Anthropic",
+          "X"
+        ],
+        "people": [],
+        "products": [
+          "Claude",
+          "Codex"
+        ],
+        "models": []
+      },
+      "concepts": [],
+      "summary": [
+        "# Why devs are deleting Umberfinch #anthropic #claude #tech\nOkay, remember how Anthropic got in trouble a few days ago for shipping spyware in hopes of stopping fraud"
+      ],
+      "transcript_chars": 2607,
+      "folder": "2027-01-01-why-devs-are-deleting-umberfinch-anthropic-claude-tech"
+    },
     {
       "title": "How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge",
       "video_id": "wsTKtx5yhV4",
