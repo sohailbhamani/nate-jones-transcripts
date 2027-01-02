@@ -35,6 +35,7 @@ yt_tags:
   - "nate b jones"
 
 
+
 # AI-enriched metadata
 content_type: "Case Study"
 primary_topic: "AI Tools"
